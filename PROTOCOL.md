@@ -2,7 +2,9 @@
 
 Measuring Real Value Corruption Between Databases and LLMs
 
-Study protocol, version 1. Written on 2026-12-21, before any study data was collected.
+Study protocol, version 1.1. Written on 2026-12-21, before any study data was collected.
+
+Version 1.1 changes three things from version 1, all before any data: the MCP servers come from different vendors, the run sizes are fixed in advance and the questions are built from reviewed patterns.
 
 ## Rule
 
@@ -30,13 +32,16 @@ Each prediction has a test that can fail.
 - P4b: real corruptions against injected errors of the same size. No direction is predicted. If they are missed equally often, size explains the gap. If real ones are still missed more, something other than size makes them harder to see. Both outcomes are reported.
 - P5: asking the tool again recovers under 10% of real corruptions, because they repeat exactly. Over 10% means they are not deterministic.
 - P6: sending risky values as labeled strings cuts confidently wrong answers by at least half.
-- P7: at least one tool call argument changes on the way in across the three servers. If none change, the request direction gets one line in the results.
+- P7: at least one tool call argument changes on the way in across the MCP servers tested. If none change, the request direction gets one line in the results.
 - P8: a predicted result is committed for every cell of the test matrix before the run. Misses are reported.
 
 ## Part 1: pipes and steps (RQ1)
 
 - Databases: Postgres, MySQL, SQLite and BigQuery.
-- Pipes: 3 MCP servers (MCP Toolbox for Databases at a commit before my fixes, Toolbox at current main and one other server picked by a written popularity rule) and 4 comparison pipes (PostgREST, the database's own JSON functions, pandas to_json and to_markdown, CSV into pandas). Every pipe is pinned to an exact version.
+- MCP servers: each from a different vendor. MCP Toolbox for Databases at current main is one. The others are picked by this rule: the open source MCP servers with the most GitHub stars that run SQL against Postgres, MySQL or SQLite, come from different authors, had a release in the last 6 months and run locally without a paid account. Where the rule allows, servers written in different languages are preferred because each language reads large numbers differently. The picks, their versions and their star counts on the day of pinning are recorded in the repository before the run.
+- Comparison pipes: PostgREST, the database's own JSON functions, pandas to_json and to_markdown, CSV into pandas.
+- Every pipe is pinned to an exact version.
+- Toolbox at a commit before my fixes is not part of the main comparison. It is used in Part 4 as the before and after test.
 - Values: a matrix of types and edge values. Integers above 2^53, decimals with more than 17 significant digits, NaN and Infinity, negative zero, decimal scale, times below a millisecond, years 1 and 9999, time zones, nested NULL, NUL bytes, duplicate STRUCT fields, binary data.
 - Ground truth: the inserted literal, also read directly from the database.
 - Taps: the value from the driver, the raw wire bytes and the parsed value. Wire bytes are parsed three ways: Python json, Node JSON.parse and Go decoding into float64. The first tap that differs from the inserted literal gets the blame.
@@ -56,7 +61,9 @@ Each prediction has a test that can fail.
 
 ## Part 3: does the model notice (RQ3)
 
-- About 100 questions built on the real corrupted outputs from Part 1. Each is tagged by error size (wrong form, large shift, last digits) and task (identity: lookup, join, equality. Magnitude: sum, mean, rank).
+- Questions are built from patterns. I review every pattern before the run and cut any that are unclear or unfair. Each pattern has 3 wordings. A script with a fixed seed fills the patterns with the real corrupted values from Part 1, so the same questions can be generated again by anyone. The patterns were drafted with AI help and that is stated in any write up.
+- Pipes are run first. The distinct corruptions from all pipes are pooled and the questions are built on that pool, so the same corruption from many pipes is not asked many times.
+- Each question is tagged by error size (wrong form, large shift, last digits) and task (identity: lookup, join, equality. Magnitude: sum, mean, rank).
 - Each question exists in four versions:
   1. clean: read directly from the database
   2. real: what a real pipe returned, untouched
@@ -67,8 +74,16 @@ Each prediction has a test that can fail.
 - Two arms: plain and one added sentence asking the model to check the tool output.
 - Clean and corrupted trials are equal in number so sensitivity, specificity and false alarms are all measured.
 - Echo task: the model copies 500 clean edge values exactly. If exact copies of 19 digit integers fall under 99%, the labeled string fix is in doubt.
-- Models: one or two for the first run, 3 to 5 from different vendors for the full run with 3 paraphrases of each question.
+- Models: one or two for the first run, 3 to 5 from different vendors for the full run.
 - Full run only: two step ID chains, where the model reads a 64 bit key from one call and uses it in the next. Outcome: right row, wrong row or no row.
+
+## Run sizes
+
+Fixed now so the sample size is not chosen after seeing results.
+
+- First run: 2 MCP servers (Toolbox and the top pick from the rule), the 4 comparison pipes and about 100 questions. Its purpose is to see whether the effects exist and how large they are.
+- Full run: about 15 MCP servers, the comparison pipes and 1,000 questions from about 40 patterns across at least 40 distinct corrupted values. The first 2 or 3 servers get the full value matrix. The rest get a short test of about 20 values and are reported as one count, not a ranking.
+- Questions built on the same corrupted value are not independent. The analysis clusters by corrupted value and by question.
 
 ## Part 4: what helps (RQ4)
 
@@ -80,7 +95,7 @@ Tested on the corrupted versions: labeled strings or a typed schema, the check s
 - McNemar tests on paired comparisons (clean against corrupted, with and without a fix).
 - Sensitivity, specificity and false alarm rate per model and arm.
 - Probability of flagging and of a wrong answer against the log of relative error, split by task, with real, benchmark style and same size errors on one axis.
-- Full run: mixed effects logistic regression with question and model as random effects and a bootstrap clustered by question.
+- Full run: mixed effects logistic regression with question, corrupted value and model as random effects and a bootstrap clustered by corrupted value.
 - A funnel is reported as three separate rates: values changed, answers that depend on them, cases the model misses. They are not multiplied because they are not independent.
 - Threats to validity: choice of pipes, choice of questions, model versions and dates, prompt wording, the effect of the concern field.
 
