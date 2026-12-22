@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+part1/readgo/readgo
+part1/study.db
+part1/postgrest.conf
+part1/args-toolbox.yaml
+part1/args-dbhub.toml
+part1/results/*smoke*

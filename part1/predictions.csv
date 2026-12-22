@@ -1,0 +1,1361 @@
+zone,database,type,family,row,value,pipe,wire,python,node,go
+main,postgres,bigint,int,1,42,toolbox,exact,exact,exact,exact
+main,postgres,bigint,int,1,42,dbhub,exact,exact,exact,exact
+main,postgres,bigint,int,1,42,postgrest,exact,exact,exact,exact
+main,postgres,bigint,int,1,42,dbjson,exact,exact,exact,exact
+main,postgres,bigint,int,1,42,pandas_json,exact,exact,exact,exact
+main,postgres,bigint,int,1,42,pandas_md,exact,,,
+main,postgres,bigint,int,1,42,csv,exact,,,
+main,postgres,bigint,int,2,9007199254740992,toolbox,exact,exact,exact,exact
+main,postgres,bigint,int,2,9007199254740992,dbhub,exact,exact,exact,exact
+main,postgres,bigint,int,2,9007199254740992,postgrest,exact,exact,exact,exact
+main,postgres,bigint,int,2,9007199254740992,dbjson,exact,exact,exact,exact
+main,postgres,bigint,int,2,9007199254740992,pandas_json,exact,exact,exact,exact
+main,postgres,bigint,int,2,9007199254740992,pandas_md,exact,,,
+main,postgres,bigint,int,2,9007199254740992,csv,exact,,,
+main,postgres,bigint,int,3,9007199254740993,toolbox,exact,exact,changed,changed
+main,postgres,bigint,int,3,9007199254740993,dbhub,exact,exact,exact,exact
+main,postgres,bigint,int,3,9007199254740993,postgrest,exact,exact,changed,changed
+main,postgres,bigint,int,3,9007199254740993,dbjson,exact,exact,changed,changed
+main,postgres,bigint,int,3,9007199254740993,pandas_json,exact,exact,changed,changed
+main,postgres,bigint,int,3,9007199254740993,pandas_md,exact,,,
+main,postgres,bigint,int,3,9007199254740993,csv,exact,,,
+main,postgres,bigint,int,4,-9007199254740993,toolbox,exact,exact,changed,changed
+main,postgres,bigint,int,4,-9007199254740993,dbhub,exact,exact,exact,exact
+main,postgres,bigint,int,4,-9007199254740993,postgrest,exact,exact,changed,changed
+main,postgres,bigint,int,4,-9007199254740993,dbjson,exact,exact,changed,changed
+main,postgres,bigint,int,4,-9007199254740993,pandas_json,exact,exact,changed,changed
+main,postgres,bigint,int,4,-9007199254740993,pandas_md,exact,,,
+main,postgres,bigint,int,4,-9007199254740993,csv,exact,,,
+main,postgres,bigint,int,5,300000000000000042,toolbox,exact,exact,changed,changed
+main,postgres,bigint,int,5,300000000000000042,dbhub,exact,exact,exact,exact
+main,postgres,bigint,int,5,300000000000000042,postgrest,exact,exact,changed,changed
+main,postgres,bigint,int,5,300000000000000042,dbjson,exact,exact,changed,changed
+main,postgres,bigint,int,5,300000000000000042,pandas_json,exact,exact,changed,changed
+main,postgres,bigint,int,5,300000000000000042,pandas_md,exact,,,
+main,postgres,bigint,int,5,300000000000000042,csv,exact,,,
+main,postgres,bigint,int,6,1234567890123456789,toolbox,exact,exact,changed,changed
+main,postgres,bigint,int,6,1234567890123456789,dbhub,exact,exact,exact,exact
+main,postgres,bigint,int,6,1234567890123456789,postgrest,exact,exact,changed,changed
+main,postgres,bigint,int,6,1234567890123456789,dbjson,exact,exact,changed,changed
+main,postgres,bigint,int,6,1234567890123456789,pandas_json,exact,exact,changed,changed
+main,postgres,bigint,int,6,1234567890123456789,pandas_md,exact,,,
+main,postgres,bigint,int,6,1234567890123456789,csv,exact,,,
+main,postgres,bigint,int,7,9223372036854775807,toolbox,exact,exact,changed,changed
+main,postgres,bigint,int,7,9223372036854775807,dbhub,exact,exact,exact,exact
+main,postgres,bigint,int,7,9223372036854775807,postgrest,exact,exact,changed,changed
+main,postgres,bigint,int,7,9223372036854775807,dbjson,exact,exact,changed,changed
+main,postgres,bigint,int,7,9223372036854775807,pandas_json,exact,exact,changed,changed
+main,postgres,bigint,int,7,9223372036854775807,pandas_md,exact,,,
+main,postgres,bigint,int,7,9223372036854775807,csv,exact,,,
+main,postgres,bigint,int,8,-9223372036854775808,toolbox,exact,exact,exact,exact
+main,postgres,bigint,int,8,-9223372036854775808,dbhub,exact,exact,exact,exact
+main,postgres,bigint,int,8,-9223372036854775808,postgrest,exact,exact,exact,exact
+main,postgres,bigint,int,8,-9223372036854775808,dbjson,exact,exact,exact,exact
+main,postgres,bigint,int,8,-9223372036854775808,pandas_json,exact,exact,exact,exact
+main,postgres,bigint,int,8,-9223372036854775808,pandas_md,exact,,,
+main,postgres,bigint,int,8,-9223372036854775808,csv,exact,,,
+main,postgres,bigint,int_null,1,42,toolbox,exact,exact,exact,exact
+main,postgres,bigint,int_null,1,42,dbhub,exact,exact,exact,exact
+main,postgres,bigint,int_null,1,42,postgrest,exact,exact,exact,exact
+main,postgres,bigint,int_null,1,42,dbjson,exact,exact,exact,exact
+main,postgres,bigint,int_null,1,42,pandas_json,exact,exact,exact,exact
+main,postgres,bigint,int_null,1,42,pandas_md,exact,,,
+main,postgres,bigint,int_null,1,42,csv,exact,,,
+main,postgres,bigint,int_null,2,9007199254740993,toolbox,exact,exact,changed,changed
+main,postgres,bigint,int_null,2,9007199254740993,dbhub,exact,exact,exact,exact
+main,postgres,bigint,int_null,2,9007199254740993,postgrest,exact,exact,changed,changed
+main,postgres,bigint,int_null,2,9007199254740993,dbjson,exact,exact,changed,changed
+main,postgres,bigint,int_null,2,9007199254740993,pandas_json,changed,changed,changed,changed
+main,postgres,bigint,int_null,2,9007199254740993,pandas_md,changed,,,
+main,postgres,bigint,int_null,2,9007199254740993,csv,changed,,,
+main,postgres,bigint,int_null,3,300000000000000042,toolbox,exact,exact,changed,changed
+main,postgres,bigint,int_null,3,300000000000000042,dbhub,exact,exact,exact,exact
+main,postgres,bigint,int_null,3,300000000000000042,postgrest,exact,exact,changed,changed
+main,postgres,bigint,int_null,3,300000000000000042,dbjson,exact,exact,changed,changed
+main,postgres,bigint,int_null,3,300000000000000042,pandas_json,changed,changed,changed,changed
+main,postgres,bigint,int_null,3,300000000000000042,pandas_md,changed,,,
+main,postgres,bigint,int_null,3,300000000000000042,csv,changed,,,
+main,postgres,numeric,dec,1,19.99,toolbox,exact,exact,exact,exact
+main,postgres,numeric,dec,1,19.99,dbhub,exact,exact,exact,exact
+main,postgres,numeric,dec,1,19.99,postgrest,exact,exact,exact,exact
+main,postgres,numeric,dec,1,19.99,dbjson,exact,exact,exact,exact
+main,postgres,numeric,dec,1,19.99,pandas_json,exact,exact,exact,exact
+main,postgres,numeric,dec,1,19.99,pandas_md,exact,,,
+main,postgres,numeric,dec,1,19.99,csv,exact,,,
+main,postgres,numeric,dec,2,100.00,toolbox,exact,exact,exact,exact
+main,postgres,numeric,dec,2,100.00,dbhub,exact,exact,exact,exact
+main,postgres,numeric,dec,2,100.00,postgrest,exact,exact,exact,exact
+main,postgres,numeric,dec,2,100.00,dbjson,exact,exact,exact,exact
+main,postgres,numeric,dec,2,100.00,pandas_json,exact,exact,exact,exact
+main,postgres,numeric,dec,2,100.00,pandas_md,exact,,,
+main,postgres,numeric,dec,2,100.00,csv,exact,,,
+main,postgres,numeric,dec,3,0.1234567890123456789,toolbox,exact,changed,changed,changed
+main,postgres,numeric,dec,3,0.1234567890123456789,dbhub,exact,exact,exact,exact
+main,postgres,numeric,dec,3,0.1234567890123456789,postgrest,exact,changed,changed,changed
+main,postgres,numeric,dec,3,0.1234567890123456789,dbjson,exact,changed,changed,changed
+main,postgres,numeric,dec,3,0.1234567890123456789,pandas_json,changed,changed,changed,changed
+main,postgres,numeric,dec,3,0.1234567890123456789,pandas_md,changed,,,
+main,postgres,numeric,dec,3,0.1234567890123456789,csv,changed,,,
+main,postgres,numeric,dec,4,12345678901234567890.123456789,toolbox,exact,changed,changed,changed
+main,postgres,numeric,dec,4,12345678901234567890.123456789,dbhub,exact,exact,exact,exact
+main,postgres,numeric,dec,4,12345678901234567890.123456789,postgrest,exact,changed,changed,changed
+main,postgres,numeric,dec,4,12345678901234567890.123456789,dbjson,exact,changed,changed,changed
+main,postgres,numeric,dec,4,12345678901234567890.123456789,pandas_json,changed,changed,changed,changed
+main,postgres,numeric,dec,4,12345678901234567890.123456789,pandas_md,changed,,,
+main,postgres,numeric,dec,4,12345678901234567890.123456789,csv,changed,,,
+main,postgres,numeric,dec,5,1234567890123456789,toolbox,exact,exact,changed,changed
+main,postgres,numeric,dec,5,1234567890123456789,dbhub,exact,exact,exact,exact
+main,postgres,numeric,dec,5,1234567890123456789,postgrest,exact,exact,changed,changed
+main,postgres,numeric,dec,5,1234567890123456789,dbjson,exact,exact,changed,changed
+main,postgres,numeric,dec,5,1234567890123456789,pandas_json,changed,changed,changed,changed
+main,postgres,numeric,dec,5,1234567890123456789,pandas_md,changed,,,
+main,postgres,numeric,dec,5,1234567890123456789,csv,changed,,,
+main,postgres,numeric,dec,6,0.000000000001,toolbox,exact,exact,exact,exact
+main,postgres,numeric,dec,6,0.000000000001,dbhub,exact,exact,exact,exact
+main,postgres,numeric,dec,6,0.000000000001,postgrest,exact,exact,exact,exact
+main,postgres,numeric,dec,6,0.000000000001,dbjson,exact,exact,exact,exact
+main,postgres,numeric,dec,6,0.000000000001,pandas_json,changed,changed,changed,changed
+main,postgres,numeric,dec,6,0.000000000001,pandas_md,exact,,,
+main,postgres,numeric,dec,6,0.000000000001,csv,exact,,,
+main,postgres,numeric,dec,7,NaN,toolbox,exact,exact,exact,exact
+main,postgres,numeric,dec,7,NaN,dbhub,exact,exact,exact,exact
+main,postgres,numeric,dec,7,NaN,postgrest,exact,exact,exact,exact
+main,postgres,numeric,dec,7,NaN,dbjson,exact,exact,exact,exact
+main,postgres,numeric,dec,7,NaN,pandas_json,changed,changed,changed,changed
+main,postgres,numeric,dec,7,NaN,pandas_md,exact,,,
+main,postgres,numeric,dec,7,NaN,csv,changed,,,
+main,postgres,double precision,float,1,0.1,toolbox,exact,exact,exact,exact
+main,postgres,double precision,float,1,0.1,dbhub,exact,exact,exact,exact
+main,postgres,double precision,float,1,0.1,postgrest,exact,exact,exact,exact
+main,postgres,double precision,float,1,0.1,dbjson,exact,exact,exact,exact
+main,postgres,double precision,float,1,0.1,pandas_json,exact,exact,exact,exact
+main,postgres,double precision,float,1,0.1,pandas_md,exact,,,
+main,postgres,double precision,float,1,0.1,csv,exact,,,
+main,postgres,double precision,float,2,0.30000000000000004,toolbox,exact,exact,exact,exact
+main,postgres,double precision,float,2,0.30000000000000004,dbhub,exact,exact,exact,exact
+main,postgres,double precision,float,2,0.30000000000000004,postgrest,exact,exact,exact,exact
+main,postgres,double precision,float,2,0.30000000000000004,dbjson,exact,exact,exact,exact
+main,postgres,double precision,float,2,0.30000000000000004,pandas_json,changed,changed,changed,changed
+main,postgres,double precision,float,2,0.30000000000000004,pandas_md,changed,,,
+main,postgres,double precision,float,2,0.30000000000000004,csv,changed,,,
+main,postgres,double precision,float,3,1.7976931348623157e+308,toolbox,exact,exact,exact,exact
+main,postgres,double precision,float,3,1.7976931348623157e+308,dbhub,exact,exact,exact,exact
+main,postgres,double precision,float,3,1.7976931348623157e+308,postgrest,exact,exact,exact,exact
+main,postgres,double precision,float,3,1.7976931348623157e+308,dbjson,exact,exact,exact,exact
+main,postgres,double precision,float,3,1.7976931348623157e+308,pandas_json,exact,exact,exact,exact
+main,postgres,double precision,float,3,1.7976931348623157e+308,pandas_md,changed,,,
+main,postgres,double precision,float,3,1.7976931348623157e+308,csv,exact,,,
+main,postgres,double precision,float,4,5e-324,toolbox,exact,exact,exact,exact
+main,postgres,double precision,float,4,5e-324,dbhub,exact,exact,exact,exact
+main,postgres,double precision,float,4,5e-324,postgrest,exact,exact,exact,exact
+main,postgres,double precision,float,4,5e-324,dbjson,exact,exact,exact,exact
+main,postgres,double precision,float,4,5e-324,pandas_json,changed,changed,changed,changed
+main,postgres,double precision,float,4,5e-324,pandas_md,exact,,,
+main,postgres,double precision,float,4,5e-324,csv,exact,,,
+main,postgres,double precision,float,5,-0,toolbox,exact,exact,exact,exact
+main,postgres,double precision,float,5,-0,dbhub,exact,exact,exact,exact
+main,postgres,double precision,float,5,-0,postgrest,exact,exact,exact,exact
+main,postgres,double precision,float,5,-0,dbjson,exact,exact,exact,exact
+main,postgres,double precision,float,5,-0,pandas_json,exact,exact,exact,exact
+main,postgres,double precision,float,5,-0,pandas_md,exact,,,
+main,postgres,double precision,float,5,-0,csv,exact,,,
+main,postgres,double precision,float,6,NaN,toolbox,error,error,error,error
+main,postgres,double precision,float,6,NaN,dbhub,changed,changed,changed,changed
+main,postgres,double precision,float,6,NaN,postgrest,exact,exact,exact,exact
+main,postgres,double precision,float,6,NaN,dbjson,exact,exact,exact,exact
+main,postgres,double precision,float,6,NaN,pandas_json,changed,changed,changed,changed
+main,postgres,double precision,float,6,NaN,pandas_md,exact,,,
+main,postgres,double precision,float,6,NaN,csv,changed,,,
+main,postgres,double precision,float,7,Infinity,toolbox,error,error,error,error
+main,postgres,double precision,float,7,Infinity,dbhub,changed,changed,changed,changed
+main,postgres,double precision,float,7,Infinity,postgrest,exact,exact,exact,exact
+main,postgres,double precision,float,7,Infinity,dbjson,exact,exact,exact,exact
+main,postgres,double precision,float,7,Infinity,pandas_json,changed,changed,changed,changed
+main,postgres,double precision,float,7,Infinity,pandas_md,exact,,,
+main,postgres,double precision,float,7,Infinity,csv,exact,,,
+main,postgres,double precision,float,8,-Infinity,toolbox,error,error,error,error
+main,postgres,double precision,float,8,-Infinity,dbhub,changed,changed,changed,changed
+main,postgres,double precision,float,8,-Infinity,postgrest,exact,exact,exact,exact
+main,postgres,double precision,float,8,-Infinity,dbjson,exact,exact,exact,exact
+main,postgres,double precision,float,8,-Infinity,pandas_json,changed,changed,changed,changed
+main,postgres,double precision,float,8,-Infinity,pandas_md,exact,,,
+main,postgres,double precision,float,8,-Infinity,csv,exact,,,
+main,postgres,real,float,1,0.1,toolbox,exact,exact,exact,exact
+main,postgres,real,float,1,0.1,dbhub,exact,exact,exact,exact
+main,postgres,real,float,1,0.1,postgrest,exact,exact,exact,exact
+main,postgres,real,float,1,0.1,dbjson,exact,exact,exact,exact
+main,postgres,real,float,1,0.1,pandas_json,exact,exact,exact,exact
+main,postgres,real,float,1,0.1,pandas_md,exact,,,
+main,postgres,real,float,1,0.1,csv,exact,,,
+main,postgres,real,float,2,16777216,toolbox,exact,exact,exact,exact
+main,postgres,real,float,2,16777216,dbhub,exact,exact,exact,exact
+main,postgres,real,float,2,16777216,postgrest,exact,exact,exact,exact
+main,postgres,real,float,2,16777216,dbjson,exact,exact,exact,exact
+main,postgres,real,float,2,16777216,pandas_json,exact,exact,exact,exact
+main,postgres,real,float,2,16777216,pandas_md,changed,,,
+main,postgres,real,float,2,16777216,csv,exact,,,
+main,postgres,real,float,3,3.4028235e+38,toolbox,exact,exact,exact,exact
+main,postgres,real,float,3,3.4028235e+38,dbhub,exact,exact,exact,exact
+main,postgres,real,float,3,3.4028235e+38,postgrest,exact,exact,exact,exact
+main,postgres,real,float,3,3.4028235e+38,dbjson,exact,exact,exact,exact
+main,postgres,real,float,3,3.4028235e+38,pandas_json,exact,exact,exact,exact
+main,postgres,real,float,3,3.4028235e+38,pandas_md,changed,,,
+main,postgres,real,float,3,3.4028235e+38,csv,exact,,,
+main,postgres,date,date,1,2024-03-01,toolbox,form,form,form,form
+main,postgres,date,date,1,2024-03-01,dbhub,exact,exact,exact,exact
+main,postgres,date,date,1,2024-03-01,postgrest,exact,exact,exact,exact
+main,postgres,date,date,1,2024-03-01,dbjson,exact,exact,exact,exact
+main,postgres,date,date,1,2024-03-01,pandas_json,form,form,form,form
+main,postgres,date,date,1,2024-03-01,pandas_md,exact,,,
+main,postgres,date,date,1,2024-03-01,csv,exact,,,
+main,postgres,date,date,2,1969-12-31,toolbox,form,form,form,form
+main,postgres,date,date,2,1969-12-31,dbhub,exact,exact,exact,exact
+main,postgres,date,date,2,1969-12-31,postgrest,exact,exact,exact,exact
+main,postgres,date,date,2,1969-12-31,dbjson,exact,exact,exact,exact
+main,postgres,date,date,2,1969-12-31,pandas_json,form,form,form,form
+main,postgres,date,date,2,1969-12-31,pandas_md,exact,,,
+main,postgres,date,date,2,1969-12-31,csv,exact,,,
+main,postgres,date,date,3,0001-01-01,toolbox,form,form,form,form
+main,postgres,date,date,3,0001-01-01,dbhub,exact,exact,exact,exact
+main,postgres,date,date,3,0001-01-01,postgrest,exact,exact,exact,exact
+main,postgres,date,date,3,0001-01-01,dbjson,exact,exact,exact,exact
+main,postgres,date,date,3,0001-01-01,pandas_json,form,form,form,form
+main,postgres,date,date,3,0001-01-01,pandas_md,exact,,,
+main,postgres,date,date,3,0001-01-01,csv,exact,,,
+main,postgres,date,date,4,9999-12-31,toolbox,form,form,form,form
+main,postgres,date,date,4,9999-12-31,dbhub,exact,exact,exact,exact
+main,postgres,date,date,4,9999-12-31,postgrest,exact,exact,exact,exact
+main,postgres,date,date,4,9999-12-31,dbjson,exact,exact,exact,exact
+main,postgres,date,date,4,9999-12-31,pandas_json,form,form,form,form
+main,postgres,date,date,4,9999-12-31,pandas_md,exact,,,
+main,postgres,date,date,4,9999-12-31,csv,exact,,,
+main,postgres,date,date,5,infinity,toolbox,error,error,error,error
+main,postgres,date,date,5,infinity,dbhub,exact,exact,exact,exact
+main,postgres,date,date,5,infinity,postgrest,exact,exact,exact,exact
+main,postgres,date,date,5,infinity,dbjson,exact,exact,exact,exact
+main,postgres,date,date,5,infinity,pandas_json,error,error,error,error
+main,postgres,date,date,5,infinity,pandas_md,error,,,
+main,postgres,date,date,5,infinity,csv,exact,,,
+main,postgres,timestamp,ts,1,2024-03-01 12:34:56,toolbox,form,form,form,form
+main,postgres,timestamp,ts,1,2024-03-01 12:34:56,dbhub,exact,exact,exact,exact
+main,postgres,timestamp,ts,1,2024-03-01 12:34:56,postgrest,exact,exact,exact,exact
+main,postgres,timestamp,ts,1,2024-03-01 12:34:56,dbjson,exact,exact,exact,exact
+main,postgres,timestamp,ts,1,2024-03-01 12:34:56,pandas_json,form,form,form,form
+main,postgres,timestamp,ts,1,2024-03-01 12:34:56,pandas_md,exact,,,
+main,postgres,timestamp,ts,1,2024-03-01 12:34:56,csv,exact,,,
+main,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,toolbox,form,form,form,form
+main,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,dbhub,exact,exact,exact,exact
+main,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,postgrest,exact,exact,exact,exact
+main,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,dbjson,exact,exact,exact,exact
+main,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,pandas_json,changed,changed,changed,changed
+main,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,pandas_md,exact,,,
+main,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,csv,exact,,,
+main,postgres,timestamp,ts,3,2024-03-10 02:30:00,toolbox,form,form,form,form
+main,postgres,timestamp,ts,3,2024-03-10 02:30:00,dbhub,exact,exact,exact,exact
+main,postgres,timestamp,ts,3,2024-03-10 02:30:00,postgrest,exact,exact,exact,exact
+main,postgres,timestamp,ts,3,2024-03-10 02:30:00,dbjson,exact,exact,exact,exact
+main,postgres,timestamp,ts,3,2024-03-10 02:30:00,pandas_json,form,form,form,form
+main,postgres,timestamp,ts,3,2024-03-10 02:30:00,pandas_md,exact,,,
+main,postgres,timestamp,ts,3,2024-03-10 02:30:00,csv,exact,,,
+main,postgres,timestamp,ts,4,0001-01-01 00:00:00,toolbox,form,form,form,form
+main,postgres,timestamp,ts,4,0001-01-01 00:00:00,dbhub,exact,exact,exact,exact
+main,postgres,timestamp,ts,4,0001-01-01 00:00:00,postgrest,exact,exact,exact,exact
+main,postgres,timestamp,ts,4,0001-01-01 00:00:00,dbjson,exact,exact,exact,exact
+main,postgres,timestamp,ts,4,0001-01-01 00:00:00,pandas_json,form,form,form,form
+main,postgres,timestamp,ts,4,0001-01-01 00:00:00,pandas_md,exact,,,
+main,postgres,timestamp,ts,4,0001-01-01 00:00:00,csv,exact,,,
+main,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,toolbox,form,form,form,form
+main,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,dbhub,exact,exact,exact,exact
+main,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,postgrest,exact,exact,exact,exact
+main,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,dbjson,exact,exact,exact,exact
+main,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,pandas_json,changed,changed,changed,changed
+main,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,pandas_md,exact,,,
+main,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,csv,exact,,,
+main,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,toolbox,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,dbhub,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,postgrest,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,dbjson,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,pandas_json,form,form,form,form
+main,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,pandas_md,exact,,,
+main,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,csv,exact,,,
+main,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,toolbox,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,dbhub,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,postgrest,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,dbjson,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,pandas_json,changed,changed,changed,changed
+main,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,pandas_md,exact,,,
+main,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,csv,exact,,,
+main,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,toolbox,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,dbhub,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,postgrest,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,dbjson,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,pandas_json,form,form,form,form
+main,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,pandas_md,exact,,,
+main,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,csv,exact,,,
+main,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,toolbox,changed,changed,changed,changed
+main,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,dbhub,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,postgrest,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,dbjson,exact,exact,exact,exact
+main,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,pandas_json,form,form,form,form
+main,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,pandas_md,exact,,,
+main,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,csv,exact,,,
+main,postgres,time,time,1,12:34:56,toolbox,form,form,form,form
+main,postgres,time,time,1,12:34:56,dbhub,exact,exact,exact,exact
+main,postgres,time,time,1,12:34:56,postgrest,exact,exact,exact,exact
+main,postgres,time,time,1,12:34:56,dbjson,exact,exact,exact,exact
+main,postgres,time,time,1,12:34:56,pandas_json,exact,exact,exact,exact
+main,postgres,time,time,1,12:34:56,pandas_md,exact,,,
+main,postgres,time,time,1,12:34:56,csv,exact,,,
+main,postgres,time,time,2,12:34:56.123456,toolbox,form,form,form,form
+main,postgres,time,time,2,12:34:56.123456,dbhub,exact,exact,exact,exact
+main,postgres,time,time,2,12:34:56.123456,postgrest,exact,exact,exact,exact
+main,postgres,time,time,2,12:34:56.123456,dbjson,exact,exact,exact,exact
+main,postgres,time,time,2,12:34:56.123456,pandas_json,exact,exact,exact,exact
+main,postgres,time,time,2,12:34:56.123456,pandas_md,exact,,,
+main,postgres,time,time,2,12:34:56.123456,csv,exact,,,
+main,postgres,time,time,3,24:00:00,toolbox,form,form,form,form
+main,postgres,time,time,3,24:00:00,dbhub,exact,exact,exact,exact
+main,postgres,time,time,3,24:00:00,postgrest,exact,exact,exact,exact
+main,postgres,time,time,3,24:00:00,dbjson,exact,exact,exact,exact
+main,postgres,time,time,3,24:00:00,pandas_json,error,error,error,error
+main,postgres,time,time,3,24:00:00,pandas_md,error,,,
+main,postgres,time,time,3,24:00:00,csv,exact,,,
+main,postgres,interval,interval,1,1 mon,toolbox,form,form,form,form
+main,postgres,interval,interval,1,1 mon,dbhub,form,form,form,form
+main,postgres,interval,interval,1,1 mon,postgrest,exact,exact,exact,exact
+main,postgres,interval,interval,1,1 mon,dbjson,exact,exact,exact,exact
+main,postgres,interval,interval,1,1 mon,pandas_json,changed,changed,changed,changed
+main,postgres,interval,interval,1,1 mon,pandas_md,changed,,,
+main,postgres,interval,interval,1,1 mon,csv,exact,,,
+main,postgres,interval,interval,2,-1 days +02:03:04,toolbox,form,form,form,form
+main,postgres,interval,interval,2,-1 days +02:03:04,dbhub,form,form,form,form
+main,postgres,interval,interval,2,-1 days +02:03:04,postgrest,exact,exact,exact,exact
+main,postgres,interval,interval,2,-1 days +02:03:04,dbjson,exact,exact,exact,exact
+main,postgres,interval,interval,2,-1 days +02:03:04,pandas_json,form,form,form,form
+main,postgres,interval,interval,2,-1 days +02:03:04,pandas_md,form,,,
+main,postgres,interval,interval,2,-1 days +02:03:04,csv,exact,,,
+main,postgres,interval,interval,3,1 year 2 mons 3 days 04:05:06.789,toolbox,form,form,form,form
+main,postgres,interval,interval,3,1 year 2 mons 3 days 04:05:06.789,dbhub,form,form,form,form
+main,postgres,interval,interval,3,1 year 2 mons 3 days 04:05:06.789,postgrest,exact,exact,exact,exact
+main,postgres,interval,interval,3,1 year 2 mons 3 days 04:05:06.789,dbjson,exact,exact,exact,exact
+main,postgres,interval,interval,3,1 year 2 mons 3 days 04:05:06.789,pandas_json,changed,changed,changed,changed
+main,postgres,interval,interval,3,1 year 2 mons 3 days 04:05:06.789,pandas_md,changed,,,
+main,postgres,interval,interval,3,1 year 2 mons 3 days 04:05:06.789,csv,exact,,,
+main,postgres,interval,interval,4,00:00:00.000001,toolbox,form,form,form,form
+main,postgres,interval,interval,4,00:00:00.000001,dbhub,form,form,form,form
+main,postgres,interval,interval,4,00:00:00.000001,postgrest,exact,exact,exact,exact
+main,postgres,interval,interval,4,00:00:00.000001,dbjson,exact,exact,exact,exact
+main,postgres,interval,interval,4,00:00:00.000001,pandas_json,changed,changed,changed,changed
+main,postgres,interval,interval,4,00:00:00.000001,pandas_md,form,,,
+main,postgres,interval,interval,4,00:00:00.000001,csv,exact,,,
+main,postgres,bytea,bytes,1,48656c6c6f,toolbox,form,form,form,form
+main,postgres,bytea,bytes,1,48656c6c6f,dbhub,form,form,form,form
+main,postgres,bytea,bytes,1,48656c6c6f,postgrest,exact,exact,exact,exact
+main,postgres,bytea,bytes,1,48656c6c6f,dbjson,exact,exact,exact,exact
+main,postgres,bytea,bytes,1,48656c6c6f,pandas_json,form,form,form,form
+main,postgres,bytea,bytes,1,48656c6c6f,pandas_md,form,,,
+main,postgres,bytea,bytes,1,48656c6c6f,csv,exact,,,
+main,postgres,bytea,bytes,2,deadbeef,toolbox,form,form,form,form
+main,postgres,bytea,bytes,2,deadbeef,dbhub,form,form,form,form
+main,postgres,bytea,bytes,2,deadbeef,postgrest,exact,exact,exact,exact
+main,postgres,bytea,bytes,2,deadbeef,dbjson,exact,exact,exact,exact
+main,postgres,bytea,bytes,2,deadbeef,pandas_json,error,error,error,error
+main,postgres,bytea,bytes,2,deadbeef,pandas_md,form,,,
+main,postgres,bytea,bytes,2,deadbeef,csv,exact,,,
+main,postgres,bytea,bytes,3,00,toolbox,form,form,form,form
+main,postgres,bytea,bytes,3,00,dbhub,form,form,form,form
+main,postgres,bytea,bytes,3,00,postgrest,exact,exact,exact,exact
+main,postgres,bytea,bytes,3,00,dbjson,exact,exact,exact,exact
+main,postgres,bytea,bytes,3,00,pandas_json,form,form,form,form
+main,postgres,bytea,bytes,3,00,pandas_md,form,,,
+main,postgres,bytea,bytes,3,00,csv,exact,,,
+main,postgres,bytea,bytes,4,,toolbox,form,form,form,form
+main,postgres,bytea,bytes,4,,dbhub,form,form,form,form
+main,postgres,bytea,bytes,4,,postgrest,exact,exact,exact,exact
+main,postgres,bytea,bytes,4,,dbjson,exact,exact,exact,exact
+main,postgres,bytea,bytes,4,,pandas_json,form,form,form,form
+main,postgres,bytea,bytes,4,,pandas_md,form,,,
+main,postgres,bytea,bytes,4,,csv,exact,,,
+main,postgres,uuid,text,1,a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11,toolbox,exact,exact,exact,exact
+main,postgres,uuid,text,1,a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11,dbhub,exact,exact,exact,exact
+main,postgres,uuid,text,1,a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11,postgrest,exact,exact,exact,exact
+main,postgres,uuid,text,1,a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11,dbjson,exact,exact,exact,exact
+main,postgres,uuid,text,1,a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11,pandas_json,error,error,error,error
+main,postgres,uuid,text,1,a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11,pandas_md,exact,,,
+main,postgres,uuid,text,1,a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11,csv,exact,,,
+main,postgres,jsonb,json,1,"{""id"": 9007199254740993}",toolbox,changed,changed,changed,changed
+main,postgres,jsonb,json,1,"{""id"": 9007199254740993}",dbhub,changed,changed,changed,changed
+main,postgres,jsonb,json,1,"{""id"": 9007199254740993}",postgrest,exact,exact,changed,changed
+main,postgres,jsonb,json,1,"{""id"": 9007199254740993}",dbjson,exact,exact,changed,changed
+main,postgres,jsonb,json,1,"{""id"": 9007199254740993}",pandas_json,exact,exact,changed,changed
+main,postgres,jsonb,json,1,"{""id"": 9007199254740993}",pandas_md,form,,,
+main,postgres,jsonb,json,1,"{""id"": 9007199254740993}",csv,exact,,,
+main,postgres,jsonb,json,2,"{""a"": 1.10}",toolbox,exact,exact,exact,exact
+main,postgres,jsonb,json,2,"{""a"": 1.10}",dbhub,exact,exact,exact,exact
+main,postgres,jsonb,json,2,"{""a"": 1.10}",postgrest,exact,exact,exact,exact
+main,postgres,jsonb,json,2,"{""a"": 1.10}",dbjson,exact,exact,exact,exact
+main,postgres,jsonb,json,2,"{""a"": 1.10}",pandas_json,exact,exact,exact,exact
+main,postgres,jsonb,json,2,"{""a"": 1.10}",pandas_md,form,,,
+main,postgres,jsonb,json,2,"{""a"": 1.10}",csv,exact,,,
+main,postgres,jsonb,json,3,"{""x"": null}",toolbox,exact,exact,exact,exact
+main,postgres,jsonb,json,3,"{""x"": null}",dbhub,exact,exact,exact,exact
+main,postgres,jsonb,json,3,"{""x"": null}",postgrest,exact,exact,exact,exact
+main,postgres,jsonb,json,3,"{""x"": null}",dbjson,exact,exact,exact,exact
+main,postgres,jsonb,json,3,"{""x"": null}",pandas_json,exact,exact,exact,exact
+main,postgres,jsonb,json,3,"{""x"": null}",pandas_md,form,,,
+main,postgres,jsonb,json,3,"{""x"": null}",csv,exact,,,
+main,postgres,int[],array,1,"[1,2,3]",toolbox,exact,exact,exact,exact
+main,postgres,int[],array,1,"[1,2,3]",dbhub,exact,exact,exact,exact
+main,postgres,int[],array,1,"[1,2,3]",postgrest,exact,exact,exact,exact
+main,postgres,int[],array,1,"[1,2,3]",dbjson,exact,exact,exact,exact
+main,postgres,int[],array,1,"[1,2,3]",pandas_json,exact,exact,exact,exact
+main,postgres,int[],array,1,"[1,2,3]",pandas_md,exact,,,
+main,postgres,int[],array,1,"[1,2,3]",csv,exact,,,
+main,postgres,int[],array,2,"[[1,2],[3,4]]",toolbox,changed,changed,changed,changed
+main,postgres,int[],array,2,"[[1,2],[3,4]]",dbhub,exact,exact,exact,exact
+main,postgres,int[],array,2,"[[1,2],[3,4]]",postgrest,exact,exact,exact,exact
+main,postgres,int[],array,2,"[[1,2],[3,4]]",dbjson,exact,exact,exact,exact
+main,postgres,int[],array,2,"[[1,2],[3,4]]",pandas_json,exact,exact,exact,exact
+main,postgres,int[],array,2,"[[1,2],[3,4]]",pandas_md,exact,,,
+main,postgres,int[],array,2,"[[1,2],[3,4]]",csv,exact,,,
+main,postgres,int[],array,3,"[1,null]",toolbox,exact,exact,exact,exact
+main,postgres,int[],array,3,"[1,null]",dbhub,exact,exact,exact,exact
+main,postgres,int[],array,3,"[1,null]",postgrest,exact,exact,exact,exact
+main,postgres,int[],array,3,"[1,null]",dbjson,exact,exact,exact,exact
+main,postgres,int[],array,3,"[1,null]",pandas_json,exact,exact,exact,exact
+main,postgres,int[],array,3,"[1,null]",pandas_md,exact,,,
+main,postgres,int[],array,3,"[1,null]",csv,exact,,,
+main,postgres,bigint[],array,1,[9007199254740993],toolbox,exact,exact,changed,changed
+main,postgres,bigint[],array,1,[9007199254740993],dbhub,exact,exact,exact,exact
+main,postgres,bigint[],array,1,[9007199254740993],postgrest,exact,exact,changed,changed
+main,postgres,bigint[],array,1,[9007199254740993],dbjson,exact,exact,changed,changed
+main,postgres,bigint[],array,1,[9007199254740993],pandas_json,exact,exact,changed,changed
+main,postgres,bigint[],array,1,[9007199254740993],pandas_md,exact,,,
+main,postgres,bigint[],array,1,[9007199254740993],csv,exact,,,
+main,postgres,varbit,bits,1,101,toolbox,form,form,form,form
+main,postgres,varbit,bits,1,101,dbhub,exact,exact,exact,exact
+main,postgres,varbit,bits,1,101,postgrest,exact,exact,exact,exact
+main,postgres,varbit,bits,1,101,dbjson,exact,exact,exact,exact
+main,postgres,varbit,bits,1,101,pandas_json,exact,exact,exact,exact
+main,postgres,varbit,bits,1,101,pandas_md,exact,,,
+main,postgres,varbit,bits,1,101,csv,exact,,,
+main,postgres,int4range,text,1,"[1,5)",toolbox,changed,changed,changed,changed
+main,postgres,int4range,text,1,"[1,5)",dbhub,exact,exact,exact,exact
+main,postgres,int4range,text,1,"[1,5)",postgrest,exact,exact,exact,exact
+main,postgres,int4range,text,1,"[1,5)",dbjson,exact,exact,exact,exact
+main,postgres,int4range,text,1,"[1,5)",pandas_json,changed,changed,changed,changed
+main,postgres,int4range,text,1,"[1,5)",pandas_md,exact,,,
+main,postgres,int4range,text,1,"[1,5)",csv,exact,,,
+main,postgres,boolean,bool,1,true,toolbox,exact,exact,exact,exact
+main,postgres,boolean,bool,1,true,dbhub,exact,exact,exact,exact
+main,postgres,boolean,bool,1,true,postgrest,exact,exact,exact,exact
+main,postgres,boolean,bool,1,true,dbjson,exact,exact,exact,exact
+main,postgres,boolean,bool,1,true,pandas_json,exact,exact,exact,exact
+main,postgres,boolean,bool,1,true,pandas_md,exact,,,
+main,postgres,boolean,bool,1,true,csv,form,,,
+main,postgres,boolean,bool,2,false,toolbox,exact,exact,exact,exact
+main,postgres,boolean,bool,2,false,dbhub,exact,exact,exact,exact
+main,postgres,boolean,bool,2,false,postgrest,exact,exact,exact,exact
+main,postgres,boolean,bool,2,false,dbjson,exact,exact,exact,exact
+main,postgres,boolean,bool,2,false,pandas_json,exact,exact,exact,exact
+main,postgres,boolean,bool,2,false,pandas_md,exact,,,
+main,postgres,boolean,bool,2,false,csv,form,,,
+main,postgres,text,text,1,00123,toolbox,exact,exact,exact,exact
+main,postgres,text,text,1,00123,dbhub,exact,exact,exact,exact
+main,postgres,text,text,1,00123,postgrest,exact,exact,exact,exact
+main,postgres,text,text,1,00123,dbjson,exact,exact,exact,exact
+main,postgres,text,text,1,00123,pandas_json,exact,exact,exact,exact
+main,postgres,text,text,1,00123,pandas_md,exact,,,
+main,postgres,text,text,1,00123,csv,changed,,,
+main,postgres,text,text,2,NA,toolbox,exact,exact,exact,exact
+main,postgres,text,text,2,NA,dbhub,exact,exact,exact,exact
+main,postgres,text,text,2,NA,postgrest,exact,exact,exact,exact
+main,postgres,text,text,2,NA,dbjson,exact,exact,exact,exact
+main,postgres,text,text,2,NA,pandas_json,exact,exact,exact,exact
+main,postgres,text,text,2,NA,pandas_md,exact,,,
+main,postgres,text,text,2,NA,csv,changed,,,
+main,postgres,text,text,3,1E10,toolbox,exact,exact,exact,exact
+main,postgres,text,text,3,1E10,dbhub,exact,exact,exact,exact
+main,postgres,text,text,3,1E10,postgrest,exact,exact,exact,exact
+main,postgres,text,text,3,1E10,dbjson,exact,exact,exact,exact
+main,postgres,text,text,3,1E10,pandas_json,exact,exact,exact,exact
+main,postgres,text,text,3,1E10,pandas_md,changed,,,
+main,postgres,text,text,3,1E10,csv,changed,,,
+main,postgres,text,text,4,true,toolbox,exact,exact,exact,exact
+main,postgres,text,text,4,true,dbhub,exact,exact,exact,exact
+main,postgres,text,text,4,true,postgrest,exact,exact,exact,exact
+main,postgres,text,text,4,true,dbjson,exact,exact,exact,exact
+main,postgres,text,text,4,true,pandas_json,exact,exact,exact,exact
+main,postgres,text,text,4,true,pandas_md,exact,,,
+main,postgres,text,text,4,true,csv,changed,,,
+main,postgres,text,text,5,null,toolbox,exact,exact,exact,exact
+main,postgres,text,text,5,null,dbhub,exact,exact,exact,exact
+main,postgres,text,text,5,null,postgrest,exact,exact,exact,exact
+main,postgres,text,text,5,null,dbjson,exact,exact,exact,exact
+main,postgres,text,text,5,null,pandas_json,exact,exact,exact,exact
+main,postgres,text,text,5,null,pandas_md,exact,,,
+main,postgres,text,text,5,null,csv,changed,,,
+main,postgres,text,text,6,,toolbox,exact,exact,exact,exact
+main,postgres,text,text,6,,dbhub,exact,exact,exact,exact
+main,postgres,text,text,6,,postgrest,exact,exact,exact,exact
+main,postgres,text,text,6,,dbjson,exact,exact,exact,exact
+main,postgres,text,text,6,,pandas_json,exact,exact,exact,exact
+main,postgres,text,text,6,,pandas_md,exact,,,
+main,postgres,text,text,6,,csv,exact,,,
+main,postgres,text,text,7,  pad ,toolbox,exact,exact,exact,exact
+main,postgres,text,text,7,  pad ,dbhub,exact,exact,exact,exact
+main,postgres,text,text,7,  pad ,postgrest,exact,exact,exact,exact
+main,postgres,text,text,7,  pad ,dbjson,exact,exact,exact,exact
+main,postgres,text,text,7,  pad ,pandas_json,exact,exact,exact,exact
+main,postgres,text,text,7,  pad ,pandas_md,changed,,,
+main,postgres,text,text,7,  pad ,csv,exact,,,
+main,postgres,text,text,8,\u65e5\u672c\U0001f600,toolbox,exact,exact,exact,exact
+main,postgres,text,text,8,\u65e5\u672c\U0001f600,dbhub,exact,exact,exact,exact
+main,postgres,text,text,8,\u65e5\u672c\U0001f600,postgrest,exact,exact,exact,exact
+main,postgres,text,text,8,\u65e5\u672c\U0001f600,dbjson,exact,exact,exact,exact
+main,postgres,text,text,8,\u65e5\u672c\U0001f600,pandas_json,exact,exact,exact,exact
+main,postgres,text,text,8,\u65e5\u672c\U0001f600,pandas_md,exact,,,
+main,postgres,text,text,8,\u65e5\u672c\U0001f600,csv,exact,,,
+main,postgres,text,text,9,a\nb,toolbox,exact,exact,exact,exact
+main,postgres,text,text,9,a\nb,dbhub,exact,exact,exact,exact
+main,postgres,text,text,9,a\nb,postgrest,exact,exact,exact,exact
+main,postgres,text,text,9,a\nb,dbjson,exact,exact,exact,exact
+main,postgres,text,text,9,a\nb,pandas_json,exact,exact,exact,exact
+main,postgres,text,text,9,a\nb,pandas_md,changed,,,
+main,postgres,text,text,9,a\nb,csv,exact,,,
+main,postgres,text,text,10,"He said ""hi"", ok",toolbox,exact,exact,exact,exact
+main,postgres,text,text,10,"He said ""hi"", ok",dbhub,exact,exact,exact,exact
+main,postgres,text,text,10,"He said ""hi"", ok",postgrest,exact,exact,exact,exact
+main,postgres,text,text,10,"He said ""hi"", ok",dbjson,exact,exact,exact,exact
+main,postgres,text,text,10,"He said ""hi"", ok",pandas_json,exact,exact,exact,exact
+main,postgres,text,text,10,"He said ""hi"", ok",pandas_md,exact,,,
+main,postgres,text,text,10,"He said ""hi"", ok",csv,exact,,,
+main,postgres,integer,null,1,NULL,toolbox,exact,exact,exact,exact
+main,postgres,integer,null,1,NULL,dbhub,exact,exact,exact,exact
+main,postgres,integer,null,1,NULL,postgrest,exact,exact,exact,exact
+main,postgres,integer,null,1,NULL,dbjson,exact,exact,exact,exact
+main,postgres,integer,null,1,NULL,pandas_json,exact,exact,exact,exact
+main,postgres,integer,null,1,NULL,pandas_md,form,,,
+main,postgres,integer,null,1,NULL,csv,form,,,
+main,mariadb,BIGINT,int,1,42,toolbox,exact,exact,exact,exact
+main,mariadb,BIGINT,int,1,42,dbhub,exact,exact,exact,exact
+main,mariadb,BIGINT,int,1,42,dbjson,exact,exact,exact,exact
+main,mariadb,BIGINT,int,1,42,pandas_json,exact,exact,exact,exact
+main,mariadb,BIGINT,int,1,42,pandas_md,exact,,,
+main,mariadb,BIGINT,int,1,42,csv,exact,,,
+main,mariadb,BIGINT,int,2,9007199254740992,toolbox,exact,exact,exact,exact
+main,mariadb,BIGINT,int,2,9007199254740992,dbhub,exact,exact,exact,exact
+main,mariadb,BIGINT,int,2,9007199254740992,dbjson,exact,exact,exact,exact
+main,mariadb,BIGINT,int,2,9007199254740992,pandas_json,exact,exact,exact,exact
+main,mariadb,BIGINT,int,2,9007199254740992,pandas_md,exact,,,
+main,mariadb,BIGINT,int,2,9007199254740992,csv,exact,,,
+main,mariadb,BIGINT,int,3,9007199254740993,toolbox,exact,exact,changed,changed
+main,mariadb,BIGINT,int,3,9007199254740993,dbhub,exact,exact,exact,exact
+main,mariadb,BIGINT,int,3,9007199254740993,dbjson,exact,exact,changed,changed
+main,mariadb,BIGINT,int,3,9007199254740993,pandas_json,exact,exact,changed,changed
+main,mariadb,BIGINT,int,3,9007199254740993,pandas_md,exact,,,
+main,mariadb,BIGINT,int,3,9007199254740993,csv,exact,,,
+main,mariadb,BIGINT,int,4,-9007199254740993,toolbox,exact,exact,changed,changed
+main,mariadb,BIGINT,int,4,-9007199254740993,dbhub,exact,exact,exact,exact
+main,mariadb,BIGINT,int,4,-9007199254740993,dbjson,exact,exact,changed,changed
+main,mariadb,BIGINT,int,4,-9007199254740993,pandas_json,exact,exact,changed,changed
+main,mariadb,BIGINT,int,4,-9007199254740993,pandas_md,exact,,,
+main,mariadb,BIGINT,int,4,-9007199254740993,csv,exact,,,
+main,mariadb,BIGINT,int,5,300000000000000042,toolbox,exact,exact,changed,changed
+main,mariadb,BIGINT,int,5,300000000000000042,dbhub,exact,exact,exact,exact
+main,mariadb,BIGINT,int,5,300000000000000042,dbjson,exact,exact,changed,changed
+main,mariadb,BIGINT,int,5,300000000000000042,pandas_json,exact,exact,changed,changed
+main,mariadb,BIGINT,int,5,300000000000000042,pandas_md,exact,,,
+main,mariadb,BIGINT,int,5,300000000000000042,csv,exact,,,
+main,mariadb,BIGINT,int,6,1234567890123456789,toolbox,exact,exact,changed,changed
+main,mariadb,BIGINT,int,6,1234567890123456789,dbhub,exact,exact,exact,exact
+main,mariadb,BIGINT,int,6,1234567890123456789,dbjson,exact,exact,changed,changed
+main,mariadb,BIGINT,int,6,1234567890123456789,pandas_json,exact,exact,changed,changed
+main,mariadb,BIGINT,int,6,1234567890123456789,pandas_md,exact,,,
+main,mariadb,BIGINT,int,6,1234567890123456789,csv,exact,,,
+main,mariadb,BIGINT,int,7,9223372036854775807,toolbox,exact,exact,changed,changed
+main,mariadb,BIGINT,int,7,9223372036854775807,dbhub,exact,exact,exact,exact
+main,mariadb,BIGINT,int,7,9223372036854775807,dbjson,exact,exact,changed,changed
+main,mariadb,BIGINT,int,7,9223372036854775807,pandas_json,exact,exact,changed,changed
+main,mariadb,BIGINT,int,7,9223372036854775807,pandas_md,exact,,,
+main,mariadb,BIGINT,int,7,9223372036854775807,csv,exact,,,
+main,mariadb,BIGINT,int,8,-9223372036854775808,toolbox,exact,exact,exact,exact
+main,mariadb,BIGINT,int,8,-9223372036854775808,dbhub,exact,exact,exact,exact
+main,mariadb,BIGINT,int,8,-9223372036854775808,dbjson,exact,exact,exact,exact
+main,mariadb,BIGINT,int,8,-9223372036854775808,pandas_json,exact,exact,exact,exact
+main,mariadb,BIGINT,int,8,-9223372036854775808,pandas_md,exact,,,
+main,mariadb,BIGINT,int,8,-9223372036854775808,csv,exact,,,
+main,mariadb,BIGINT,int_null,1,42,toolbox,exact,exact,exact,exact
+main,mariadb,BIGINT,int_null,1,42,dbhub,exact,exact,exact,exact
+main,mariadb,BIGINT,int_null,1,42,dbjson,exact,exact,exact,exact
+main,mariadb,BIGINT,int_null,1,42,pandas_json,exact,exact,exact,exact
+main,mariadb,BIGINT,int_null,1,42,pandas_md,exact,,,
+main,mariadb,BIGINT,int_null,1,42,csv,exact,,,
+main,mariadb,BIGINT,int_null,2,9007199254740993,toolbox,exact,exact,changed,changed
+main,mariadb,BIGINT,int_null,2,9007199254740993,dbhub,exact,exact,exact,exact
+main,mariadb,BIGINT,int_null,2,9007199254740993,dbjson,exact,exact,changed,changed
+main,mariadb,BIGINT,int_null,2,9007199254740993,pandas_json,changed,changed,changed,changed
+main,mariadb,BIGINT,int_null,2,9007199254740993,pandas_md,changed,,,
+main,mariadb,BIGINT,int_null,2,9007199254740993,csv,changed,,,
+main,mariadb,BIGINT,int_null,3,300000000000000042,toolbox,exact,exact,changed,changed
+main,mariadb,BIGINT,int_null,3,300000000000000042,dbhub,exact,exact,exact,exact
+main,mariadb,BIGINT,int_null,3,300000000000000042,dbjson,exact,exact,changed,changed
+main,mariadb,BIGINT,int_null,3,300000000000000042,pandas_json,changed,changed,changed,changed
+main,mariadb,BIGINT,int_null,3,300000000000000042,pandas_md,changed,,,
+main,mariadb,BIGINT,int_null,3,300000000000000042,csv,changed,,,
+main,mariadb,BIGINT UNSIGNED,int,1,18446744073709551615,toolbox,changed,changed,changed,changed
+main,mariadb,BIGINT UNSIGNED,int,1,18446744073709551615,dbhub,exact,exact,exact,exact
+main,mariadb,BIGINT UNSIGNED,int,1,18446744073709551615,dbjson,exact,exact,changed,changed
+main,mariadb,BIGINT UNSIGNED,int,1,18446744073709551615,pandas_json,exact,exact,changed,changed
+main,mariadb,BIGINT UNSIGNED,int,1,18446744073709551615,pandas_md,exact,,,
+main,mariadb,BIGINT UNSIGNED,int,1,18446744073709551615,csv,exact,,,
+main,mariadb,"DECIMAL(65,30)",dec,1,19.99,toolbox,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,1,19.99,dbhub,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,1,19.99,dbjson,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,1,19.99,pandas_json,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,1,19.99,pandas_md,exact,,,
+main,mariadb,"DECIMAL(65,30)",dec,1,19.99,csv,exact,,,
+main,mariadb,"DECIMAL(65,30)",dec,2,0.1234567890123456789,toolbox,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,2,0.1234567890123456789,dbhub,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,2,0.1234567890123456789,dbjson,exact,changed,changed,changed
+main,mariadb,"DECIMAL(65,30)",dec,2,0.1234567890123456789,pandas_json,changed,changed,changed,changed
+main,mariadb,"DECIMAL(65,30)",dec,2,0.1234567890123456789,pandas_md,changed,,,
+main,mariadb,"DECIMAL(65,30)",dec,2,0.1234567890123456789,csv,changed,,,
+main,mariadb,"DECIMAL(65,30)",dec,3,12345678901234567890.123456789,toolbox,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,3,12345678901234567890.123456789,dbhub,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,3,12345678901234567890.123456789,dbjson,exact,changed,changed,changed
+main,mariadb,"DECIMAL(65,30)",dec,3,12345678901234567890.123456789,pandas_json,changed,changed,changed,changed
+main,mariadb,"DECIMAL(65,30)",dec,3,12345678901234567890.123456789,pandas_md,changed,,,
+main,mariadb,"DECIMAL(65,30)",dec,3,12345678901234567890.123456789,csv,changed,,,
+main,mariadb,"DECIMAL(65,30)",dec,4,1234567890123456789,toolbox,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,4,1234567890123456789,dbhub,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,4,1234567890123456789,dbjson,exact,exact,changed,changed
+main,mariadb,"DECIMAL(65,30)",dec,4,1234567890123456789,pandas_json,changed,changed,changed,changed
+main,mariadb,"DECIMAL(65,30)",dec,4,1234567890123456789,pandas_md,changed,,,
+main,mariadb,"DECIMAL(65,30)",dec,4,1234567890123456789,csv,changed,,,
+main,mariadb,"DECIMAL(65,30)",dec,5,0.000000000001,toolbox,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,5,0.000000000001,dbhub,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,5,0.000000000001,dbjson,exact,exact,exact,exact
+main,mariadb,"DECIMAL(65,30)",dec,5,0.000000000001,pandas_json,changed,changed,changed,changed
+main,mariadb,"DECIMAL(65,30)",dec,5,0.000000000001,pandas_md,exact,,,
+main,mariadb,"DECIMAL(65,30)",dec,5,0.000000000001,csv,exact,,,
+main,mariadb,DOUBLE,float,1,0.1,toolbox,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,1,0.1,dbhub,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,1,0.1,dbjson,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,1,0.1,pandas_json,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,1,0.1,pandas_md,exact,,,
+main,mariadb,DOUBLE,float,1,0.1,csv,exact,,,
+main,mariadb,DOUBLE,float,2,0.30000000000000004,toolbox,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,2,0.30000000000000004,dbhub,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,2,0.30000000000000004,dbjson,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,2,0.30000000000000004,pandas_json,changed,changed,changed,changed
+main,mariadb,DOUBLE,float,2,0.30000000000000004,pandas_md,changed,,,
+main,mariadb,DOUBLE,float,2,0.30000000000000004,csv,changed,,,
+main,mariadb,DOUBLE,float,3,1.7976931348623157e+308,toolbox,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,3,1.7976931348623157e+308,dbhub,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,3,1.7976931348623157e+308,dbjson,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,3,1.7976931348623157e+308,pandas_json,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,3,1.7976931348623157e+308,pandas_md,changed,,,
+main,mariadb,DOUBLE,float,3,1.7976931348623157e+308,csv,exact,,,
+main,mariadb,DOUBLE,float,4,-0,toolbox,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,4,-0,dbhub,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,4,-0,dbjson,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,4,-0,pandas_json,exact,exact,exact,exact
+main,mariadb,DOUBLE,float,4,-0,pandas_md,exact,,,
+main,mariadb,DOUBLE,float,4,-0,csv,exact,,,
+main,mariadb,FLOAT,float,1,0.1,toolbox,exact,exact,exact,exact
+main,mariadb,FLOAT,float,1,0.1,dbhub,exact,exact,exact,exact
+main,mariadb,FLOAT,float,1,0.1,dbjson,exact,exact,exact,exact
+main,mariadb,FLOAT,float,1,0.1,pandas_json,exact,exact,exact,exact
+main,mariadb,FLOAT,float,1,0.1,pandas_md,exact,,,
+main,mariadb,FLOAT,float,1,0.1,csv,exact,,,
+main,mariadb,FLOAT,float,2,16777216,toolbox,changed,changed,changed,changed
+main,mariadb,FLOAT,float,2,16777216,dbhub,changed,changed,changed,changed
+main,mariadb,FLOAT,float,2,16777216,dbjson,exact,exact,exact,exact
+main,mariadb,FLOAT,float,2,16777216,pandas_json,changed,changed,changed,changed
+main,mariadb,FLOAT,float,2,16777216,pandas_md,changed,,,
+main,mariadb,FLOAT,float,2,16777216,csv,changed,,,
+main,mariadb,DATE,date,1,2024-03-01,toolbox,form,form,form,form
+main,mariadb,DATE,date,1,2024-03-01,dbhub,form,form,form,form
+main,mariadb,DATE,date,1,2024-03-01,dbjson,exact,exact,exact,exact
+main,mariadb,DATE,date,1,2024-03-01,pandas_json,form,form,form,form
+main,mariadb,DATE,date,1,2024-03-01,pandas_md,exact,,,
+main,mariadb,DATE,date,1,2024-03-01,csv,exact,,,
+main,mariadb,DATE,date,2,1969-12-31,toolbox,form,form,form,form
+main,mariadb,DATE,date,2,1969-12-31,dbhub,form,form,form,form
+main,mariadb,DATE,date,2,1969-12-31,dbjson,exact,exact,exact,exact
+main,mariadb,DATE,date,2,1969-12-31,pandas_json,form,form,form,form
+main,mariadb,DATE,date,2,1969-12-31,pandas_md,exact,,,
+main,mariadb,DATE,date,2,1969-12-31,csv,exact,,,
+main,mariadb,DATE,date,3,0001-01-01,toolbox,form,form,form,form
+main,mariadb,DATE,date,3,0001-01-01,dbhub,form,form,form,form
+main,mariadb,DATE,date,3,0001-01-01,dbjson,exact,exact,exact,exact
+main,mariadb,DATE,date,3,0001-01-01,pandas_json,form,form,form,form
+main,mariadb,DATE,date,3,0001-01-01,pandas_md,exact,,,
+main,mariadb,DATE,date,3,0001-01-01,csv,exact,,,
+main,mariadb,DATE,date,4,9999-12-31,toolbox,form,form,form,form
+main,mariadb,DATE,date,4,9999-12-31,dbhub,form,form,form,form
+main,mariadb,DATE,date,4,9999-12-31,dbjson,exact,exact,exact,exact
+main,mariadb,DATE,date,4,9999-12-31,pandas_json,form,form,form,form
+main,mariadb,DATE,date,4,9999-12-31,pandas_md,exact,,,
+main,mariadb,DATE,date,4,9999-12-31,csv,exact,,,
+main,mariadb,DATETIME(6),ts,1,2024-03-01 12:34:56,toolbox,form,form,form,form
+main,mariadb,DATETIME(6),ts,1,2024-03-01 12:34:56,dbhub,changed,changed,changed,changed
+main,mariadb,DATETIME(6),ts,1,2024-03-01 12:34:56,dbjson,exact,exact,exact,exact
+main,mariadb,DATETIME(6),ts,1,2024-03-01 12:34:56,pandas_json,form,form,form,form
+main,mariadb,DATETIME(6),ts,1,2024-03-01 12:34:56,pandas_md,exact,,,
+main,mariadb,DATETIME(6),ts,1,2024-03-01 12:34:56,csv,exact,,,
+main,mariadb,DATETIME(6),ts,2,2024-03-01 12:34:56.123456,toolbox,form,form,form,form
+main,mariadb,DATETIME(6),ts,2,2024-03-01 12:34:56.123456,dbhub,changed,changed,changed,changed
+main,mariadb,DATETIME(6),ts,2,2024-03-01 12:34:56.123456,dbjson,exact,exact,exact,exact
+main,mariadb,DATETIME(6),ts,2,2024-03-01 12:34:56.123456,pandas_json,changed,changed,changed,changed
+main,mariadb,DATETIME(6),ts,2,2024-03-01 12:34:56.123456,pandas_md,exact,,,
+main,mariadb,DATETIME(6),ts,2,2024-03-01 12:34:56.123456,csv,exact,,,
+main,mariadb,DATETIME(6),ts,3,2024-03-10 02:30:00,toolbox,form,form,form,form
+main,mariadb,DATETIME(6),ts,3,2024-03-10 02:30:00,dbhub,changed,changed,changed,changed
+main,mariadb,DATETIME(6),ts,3,2024-03-10 02:30:00,dbjson,exact,exact,exact,exact
+main,mariadb,DATETIME(6),ts,3,2024-03-10 02:30:00,pandas_json,form,form,form,form
+main,mariadb,DATETIME(6),ts,3,2024-03-10 02:30:00,pandas_md,exact,,,
+main,mariadb,DATETIME(6),ts,3,2024-03-10 02:30:00,csv,exact,,,
+main,mariadb,DATETIME(6),ts,4,9999-12-31 23:59:59.999999,toolbox,form,form,form,form
+main,mariadb,DATETIME(6),ts,4,9999-12-31 23:59:59.999999,dbhub,changed,changed,changed,changed
+main,mariadb,DATETIME(6),ts,4,9999-12-31 23:59:59.999999,dbjson,exact,exact,exact,exact
+main,mariadb,DATETIME(6),ts,4,9999-12-31 23:59:59.999999,pandas_json,changed,changed,changed,changed
+main,mariadb,DATETIME(6),ts,4,9999-12-31 23:59:59.999999,pandas_md,exact,,,
+main,mariadb,DATETIME(6),ts,4,9999-12-31 23:59:59.999999,csv,exact,,,
+main,mariadb,TIMESTAMP(6),tstz,1,2024-03-01 12:34:56+00,toolbox,exact,exact,exact,exact
+main,mariadb,TIMESTAMP(6),tstz,1,2024-03-01 12:34:56+00,dbhub,changed,changed,changed,changed
+main,mariadb,TIMESTAMP(6),tstz,1,2024-03-01 12:34:56+00,dbjson,form,form,form,form
+main,mariadb,TIMESTAMP(6),tstz,1,2024-03-01 12:34:56+00,pandas_json,form,form,form,form
+main,mariadb,TIMESTAMP(6),tstz,1,2024-03-01 12:34:56+00,pandas_md,form,,,
+main,mariadb,TIMESTAMP(6),tstz,1,2024-03-01 12:34:56+00,csv,form,,,
+main,mariadb,TIMESTAMP(6),tstz,2,2024-03-01 12:34:56.123456+00,toolbox,exact,exact,exact,exact
+main,mariadb,TIMESTAMP(6),tstz,2,2024-03-01 12:34:56.123456+00,dbhub,changed,changed,changed,changed
+main,mariadb,TIMESTAMP(6),tstz,2,2024-03-01 12:34:56.123456+00,dbjson,form,form,form,form
+main,mariadb,TIMESTAMP(6),tstz,2,2024-03-01 12:34:56.123456+00,pandas_json,changed,changed,changed,changed
+main,mariadb,TIMESTAMP(6),tstz,2,2024-03-01 12:34:56.123456+00,pandas_md,form,,,
+main,mariadb,TIMESTAMP(6),tstz,2,2024-03-01 12:34:56.123456+00,csv,form,,,
+main,mariadb,TIME(6),time,1,12:34:56,toolbox,exact,exact,exact,exact
+main,mariadb,TIME(6),time,1,12:34:56,dbhub,exact,exact,exact,exact
+main,mariadb,TIME(6),time,1,12:34:56,dbjson,exact,exact,exact,exact
+main,mariadb,TIME(6),time,1,12:34:56,pandas_json,form,form,form,form
+main,mariadb,TIME(6),time,1,12:34:56,pandas_md,form,,,
+main,mariadb,TIME(6),time,1,12:34:56,csv,exact,,,
+main,mariadb,TIME(6),time,2,12:34:56.123456,toolbox,exact,exact,exact,exact
+main,mariadb,TIME(6),time,2,12:34:56.123456,dbhub,exact,exact,exact,exact
+main,mariadb,TIME(6),time,2,12:34:56.123456,dbjson,exact,exact,exact,exact
+main,mariadb,TIME(6),time,2,12:34:56.123456,pandas_json,changed,changed,changed,changed
+main,mariadb,TIME(6),time,2,12:34:56.123456,pandas_md,form,,,
+main,mariadb,TIME(6),time,2,12:34:56.123456,csv,exact,,,
+main,mariadb,TIME(6),time,3,838:59:59,toolbox,exact,exact,exact,exact
+main,mariadb,TIME(6),time,3,838:59:59,dbhub,exact,exact,exact,exact
+main,mariadb,TIME(6),time,3,838:59:59,dbjson,exact,exact,exact,exact
+main,mariadb,TIME(6),time,3,838:59:59,pandas_json,form,form,form,form
+main,mariadb,TIME(6),time,3,838:59:59,pandas_md,form,,,
+main,mariadb,TIME(6),time,3,838:59:59,csv,form,,,
+main,mariadb,TIME(6),time,4,-01:00:00,toolbox,exact,exact,exact,exact
+main,mariadb,TIME(6),time,4,-01:00:00,dbhub,exact,exact,exact,exact
+main,mariadb,TIME(6),time,4,-01:00:00,dbjson,exact,exact,exact,exact
+main,mariadb,TIME(6),time,4,-01:00:00,pandas_json,form,form,form,form
+main,mariadb,TIME(6),time,4,-01:00:00,pandas_md,form,,,
+main,mariadb,TIME(6),time,4,-01:00:00,csv,form,,,
+main,mariadb,VARBINARY(16),bytes,1,48656c6c6f,toolbox,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,1,48656c6c6f,dbhub,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,1,48656c6c6f,dbjson,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,1,48656c6c6f,pandas_json,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,1,48656c6c6f,pandas_md,form,,,
+main,mariadb,VARBINARY(16),bytes,1,48656c6c6f,csv,form,,,
+main,mariadb,VARBINARY(16),bytes,2,deadbeef,toolbox,changed,changed,changed,changed
+main,mariadb,VARBINARY(16),bytes,2,deadbeef,dbhub,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,2,deadbeef,dbjson,changed,changed,changed,changed
+main,mariadb,VARBINARY(16),bytes,2,deadbeef,pandas_json,error,error,error,error
+main,mariadb,VARBINARY(16),bytes,2,deadbeef,pandas_md,form,,,
+main,mariadb,VARBINARY(16),bytes,2,deadbeef,csv,form,,,
+main,mariadb,VARBINARY(16),bytes,3,00,toolbox,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,3,00,dbhub,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,3,00,dbjson,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,3,00,pandas_json,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,3,00,pandas_md,form,,,
+main,mariadb,VARBINARY(16),bytes,3,00,csv,form,,,
+main,mariadb,VARBINARY(16),bytes,4,,toolbox,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,4,,dbhub,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,4,,dbjson,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,4,,pandas_json,form,form,form,form
+main,mariadb,VARBINARY(16),bytes,4,,pandas_md,form,,,
+main,mariadb,VARBINARY(16),bytes,4,,csv,form,,,
+main,mariadb,BIT(16),bits,1,101,toolbox,changed,changed,changed,changed
+main,mariadb,BIT(16),bits,1,101,dbhub,form,form,form,form
+main,mariadb,BIT(16),bits,1,101,dbjson,changed,changed,changed,changed
+main,mariadb,BIT(16),bits,1,101,pandas_json,form,form,form,form
+main,mariadb,BIT(16),bits,1,101,pandas_md,form,,,
+main,mariadb,BIT(16),bits,1,101,csv,form,,,
+main,mariadb,JSON,json,1,"{""id"": 9007199254740993}",toolbox,exact,exact,exact,exact
+main,mariadb,JSON,json,1,"{""id"": 9007199254740993}",dbhub,exact,exact,exact,exact
+main,mariadb,JSON,json,1,"{""id"": 9007199254740993}",dbjson,exact,exact,changed,changed
+main,mariadb,JSON,json,1,"{""id"": 9007199254740993}",pandas_json,exact,exact,exact,exact
+main,mariadb,JSON,json,1,"{""id"": 9007199254740993}",pandas_md,exact,,,
+main,mariadb,JSON,json,1,"{""id"": 9007199254740993}",csv,exact,,,
+main,mariadb,JSON,json,2,"{""a"": 1.10}",toolbox,exact,exact,exact,exact
+main,mariadb,JSON,json,2,"{""a"": 1.10}",dbhub,exact,exact,exact,exact
+main,mariadb,JSON,json,2,"{""a"": 1.10}",dbjson,exact,exact,exact,exact
+main,mariadb,JSON,json,2,"{""a"": 1.10}",pandas_json,exact,exact,exact,exact
+main,mariadb,JSON,json,2,"{""a"": 1.10}",pandas_md,exact,,,
+main,mariadb,JSON,json,2,"{""a"": 1.10}",csv,exact,,,
+main,mariadb,JSON,json,3,"{""x"": null}",toolbox,exact,exact,exact,exact
+main,mariadb,JSON,json,3,"{""x"": null}",dbhub,exact,exact,exact,exact
+main,mariadb,JSON,json,3,"{""x"": null}",dbjson,exact,exact,exact,exact
+main,mariadb,JSON,json,3,"{""x"": null}",pandas_json,exact,exact,exact,exact
+main,mariadb,JSON,json,3,"{""x"": null}",pandas_md,exact,,,
+main,mariadb,JSON,json,3,"{""x"": null}",csv,exact,,,
+main,mariadb,BOOLEAN,bool,1,true,toolbox,form,form,form,form
+main,mariadb,BOOLEAN,bool,1,true,dbhub,form,form,form,form
+main,mariadb,BOOLEAN,bool,1,true,dbjson,form,form,form,form
+main,mariadb,BOOLEAN,bool,1,true,pandas_json,form,form,form,form
+main,mariadb,BOOLEAN,bool,1,true,pandas_md,form,,,
+main,mariadb,BOOLEAN,bool,1,true,csv,form,,,
+main,mariadb,BOOLEAN,bool,2,false,toolbox,form,form,form,form
+main,mariadb,BOOLEAN,bool,2,false,dbhub,form,form,form,form
+main,mariadb,BOOLEAN,bool,2,false,dbjson,form,form,form,form
+main,mariadb,BOOLEAN,bool,2,false,pandas_json,form,form,form,form
+main,mariadb,BOOLEAN,bool,2,false,pandas_md,form,,,
+main,mariadb,BOOLEAN,bool,2,false,csv,form,,,
+main,mariadb,VARCHAR(50),text,1,00123,toolbox,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,1,00123,dbhub,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,1,00123,dbjson,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,1,00123,pandas_json,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,1,00123,pandas_md,exact,,,
+main,mariadb,VARCHAR(50),text,1,00123,csv,changed,,,
+main,mariadb,VARCHAR(50),text,2,NA,toolbox,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,2,NA,dbhub,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,2,NA,dbjson,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,2,NA,pandas_json,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,2,NA,pandas_md,exact,,,
+main,mariadb,VARCHAR(50),text,2,NA,csv,changed,,,
+main,mariadb,VARCHAR(50),text,3,1E10,toolbox,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,3,1E10,dbhub,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,3,1E10,dbjson,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,3,1E10,pandas_json,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,3,1E10,pandas_md,changed,,,
+main,mariadb,VARCHAR(50),text,3,1E10,csv,changed,,,
+main,mariadb,VARCHAR(50),text,4,true,toolbox,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,4,true,dbhub,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,4,true,dbjson,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,4,true,pandas_json,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,4,true,pandas_md,exact,,,
+main,mariadb,VARCHAR(50),text,4,true,csv,changed,,,
+main,mariadb,VARCHAR(50),text,5,null,toolbox,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,5,null,dbhub,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,5,null,dbjson,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,5,null,pandas_json,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,5,null,pandas_md,exact,,,
+main,mariadb,VARCHAR(50),text,5,null,csv,changed,,,
+main,mariadb,VARCHAR(50),text,6,,toolbox,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,6,,dbhub,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,6,,dbjson,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,6,,pandas_json,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,6,,pandas_md,exact,,,
+main,mariadb,VARCHAR(50),text,6,,csv,exact,,,
+main,mariadb,VARCHAR(50),text,7,  pad ,toolbox,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,7,  pad ,dbhub,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,7,  pad ,dbjson,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,7,  pad ,pandas_json,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,7,  pad ,pandas_md,changed,,,
+main,mariadb,VARCHAR(50),text,7,  pad ,csv,exact,,,
+main,mariadb,VARCHAR(50),text,8,\u65e5\u672c\U0001f600,toolbox,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,8,\u65e5\u672c\U0001f600,dbhub,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,8,\u65e5\u672c\U0001f600,dbjson,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,8,\u65e5\u672c\U0001f600,pandas_json,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,8,\u65e5\u672c\U0001f600,pandas_md,exact,,,
+main,mariadb,VARCHAR(50),text,8,\u65e5\u672c\U0001f600,csv,exact,,,
+main,mariadb,VARCHAR(50),text,9,a\nb,toolbox,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,9,a\nb,dbhub,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,9,a\nb,dbjson,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,9,a\nb,pandas_json,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,9,a\nb,pandas_md,changed,,,
+main,mariadb,VARCHAR(50),text,9,a\nb,csv,exact,,,
+main,mariadb,VARCHAR(50),text,10,"He said ""hi"", ok",toolbox,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,10,"He said ""hi"", ok",dbhub,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,10,"He said ""hi"", ok",dbjson,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,10,"He said ""hi"", ok",pandas_json,exact,exact,exact,exact
+main,mariadb,VARCHAR(50),text,10,"He said ""hi"", ok",pandas_md,exact,,,
+main,mariadb,VARCHAR(50),text,10,"He said ""hi"", ok",csv,exact,,,
+main,mariadb,INT,null,1,NULL,toolbox,exact,exact,exact,exact
+main,mariadb,INT,null,1,NULL,dbhub,exact,exact,exact,exact
+main,mariadb,INT,null,1,NULL,dbjson,exact,exact,exact,exact
+main,mariadb,INT,null,1,NULL,pandas_json,exact,exact,exact,exact
+main,mariadb,INT,null,1,NULL,pandas_md,form,,,
+main,mariadb,INT,null,1,NULL,csv,form,,,
+main,sqlite,INTEGER,int,1,42,toolbox,exact,exact,exact,exact
+main,sqlite,INTEGER,int,1,42,dbhub,exact,exact,exact,exact
+main,sqlite,INTEGER,int,1,42,dbjson,exact,exact,exact,exact
+main,sqlite,INTEGER,int,1,42,pandas_json,exact,exact,exact,exact
+main,sqlite,INTEGER,int,1,42,pandas_md,exact,,,
+main,sqlite,INTEGER,int,1,42,csv,exact,,,
+main,sqlite,INTEGER,int,2,9007199254740992,toolbox,exact,exact,exact,exact
+main,sqlite,INTEGER,int,2,9007199254740992,dbhub,exact,exact,exact,exact
+main,sqlite,INTEGER,int,2,9007199254740992,dbjson,exact,exact,exact,exact
+main,sqlite,INTEGER,int,2,9007199254740992,pandas_json,exact,exact,exact,exact
+main,sqlite,INTEGER,int,2,9007199254740992,pandas_md,exact,,,
+main,sqlite,INTEGER,int,2,9007199254740992,csv,exact,,,
+main,sqlite,INTEGER,int,3,9007199254740993,toolbox,exact,exact,changed,changed
+main,sqlite,INTEGER,int,3,9007199254740993,dbhub,exact,exact,exact,exact
+main,sqlite,INTEGER,int,3,9007199254740993,dbjson,exact,exact,changed,changed
+main,sqlite,INTEGER,int,3,9007199254740993,pandas_json,exact,exact,changed,changed
+main,sqlite,INTEGER,int,3,9007199254740993,pandas_md,exact,,,
+main,sqlite,INTEGER,int,3,9007199254740993,csv,exact,,,
+main,sqlite,INTEGER,int,4,-9007199254740993,toolbox,exact,exact,changed,changed
+main,sqlite,INTEGER,int,4,-9007199254740993,dbhub,exact,exact,exact,exact
+main,sqlite,INTEGER,int,4,-9007199254740993,dbjson,exact,exact,changed,changed
+main,sqlite,INTEGER,int,4,-9007199254740993,pandas_json,exact,exact,changed,changed
+main,sqlite,INTEGER,int,4,-9007199254740993,pandas_md,exact,,,
+main,sqlite,INTEGER,int,4,-9007199254740993,csv,exact,,,
+main,sqlite,INTEGER,int,5,300000000000000042,toolbox,exact,exact,changed,changed
+main,sqlite,INTEGER,int,5,300000000000000042,dbhub,exact,exact,exact,exact
+main,sqlite,INTEGER,int,5,300000000000000042,dbjson,exact,exact,changed,changed
+main,sqlite,INTEGER,int,5,300000000000000042,pandas_json,exact,exact,changed,changed
+main,sqlite,INTEGER,int,5,300000000000000042,pandas_md,exact,,,
+main,sqlite,INTEGER,int,5,300000000000000042,csv,exact,,,
+main,sqlite,INTEGER,int,6,1234567890123456789,toolbox,exact,exact,changed,changed
+main,sqlite,INTEGER,int,6,1234567890123456789,dbhub,exact,exact,exact,exact
+main,sqlite,INTEGER,int,6,1234567890123456789,dbjson,exact,exact,changed,changed
+main,sqlite,INTEGER,int,6,1234567890123456789,pandas_json,exact,exact,changed,changed
+main,sqlite,INTEGER,int,6,1234567890123456789,pandas_md,exact,,,
+main,sqlite,INTEGER,int,6,1234567890123456789,csv,exact,,,
+main,sqlite,INTEGER,int,7,9223372036854775807,toolbox,exact,exact,changed,changed
+main,sqlite,INTEGER,int,7,9223372036854775807,dbhub,exact,exact,exact,exact
+main,sqlite,INTEGER,int,7,9223372036854775807,dbjson,exact,exact,changed,changed
+main,sqlite,INTEGER,int,7,9223372036854775807,pandas_json,exact,exact,changed,changed
+main,sqlite,INTEGER,int,7,9223372036854775807,pandas_md,exact,,,
+main,sqlite,INTEGER,int,7,9223372036854775807,csv,exact,,,
+main,sqlite,INTEGER,int,8,-9223372036854775808,toolbox,exact,exact,exact,exact
+main,sqlite,INTEGER,int,8,-9223372036854775808,dbhub,exact,exact,exact,exact
+main,sqlite,INTEGER,int,8,-9223372036854775808,dbjson,exact,exact,exact,exact
+main,sqlite,INTEGER,int,8,-9223372036854775808,pandas_json,exact,exact,exact,exact
+main,sqlite,INTEGER,int,8,-9223372036854775808,pandas_md,exact,,,
+main,sqlite,INTEGER,int,8,-9223372036854775808,csv,exact,,,
+main,sqlite,INTEGER,int_null,1,42,toolbox,exact,exact,exact,exact
+main,sqlite,INTEGER,int_null,1,42,dbhub,exact,exact,exact,exact
+main,sqlite,INTEGER,int_null,1,42,dbjson,exact,exact,exact,exact
+main,sqlite,INTEGER,int_null,1,42,pandas_json,exact,exact,exact,exact
+main,sqlite,INTEGER,int_null,1,42,pandas_md,exact,,,
+main,sqlite,INTEGER,int_null,1,42,csv,exact,,,
+main,sqlite,INTEGER,int_null,2,9007199254740993,toolbox,exact,exact,changed,changed
+main,sqlite,INTEGER,int_null,2,9007199254740993,dbhub,exact,exact,exact,exact
+main,sqlite,INTEGER,int_null,2,9007199254740993,dbjson,exact,exact,changed,changed
+main,sqlite,INTEGER,int_null,2,9007199254740993,pandas_json,changed,changed,changed,changed
+main,sqlite,INTEGER,int_null,2,9007199254740993,pandas_md,changed,,,
+main,sqlite,INTEGER,int_null,2,9007199254740993,csv,changed,,,
+main,sqlite,INTEGER,int_null,3,300000000000000042,toolbox,exact,exact,changed,changed
+main,sqlite,INTEGER,int_null,3,300000000000000042,dbhub,exact,exact,exact,exact
+main,sqlite,INTEGER,int_null,3,300000000000000042,dbjson,exact,exact,changed,changed
+main,sqlite,INTEGER,int_null,3,300000000000000042,pandas_json,changed,changed,changed,changed
+main,sqlite,INTEGER,int_null,3,300000000000000042,pandas_md,changed,,,
+main,sqlite,INTEGER,int_null,3,300000000000000042,csv,changed,,,
+main,sqlite,REAL,float,1,0.1,toolbox,exact,exact,exact,exact
+main,sqlite,REAL,float,1,0.1,dbhub,exact,exact,exact,exact
+main,sqlite,REAL,float,1,0.1,dbjson,exact,exact,exact,exact
+main,sqlite,REAL,float,1,0.1,pandas_json,exact,exact,exact,exact
+main,sqlite,REAL,float,1,0.1,pandas_md,exact,,,
+main,sqlite,REAL,float,1,0.1,csv,exact,,,
+main,sqlite,REAL,float,2,0.30000000000000004,toolbox,exact,exact,exact,exact
+main,sqlite,REAL,float,2,0.30000000000000004,dbhub,exact,exact,exact,exact
+main,sqlite,REAL,float,2,0.30000000000000004,dbjson,exact,exact,exact,exact
+main,sqlite,REAL,float,2,0.30000000000000004,pandas_json,changed,changed,changed,changed
+main,sqlite,REAL,float,2,0.30000000000000004,pandas_md,changed,,,
+main,sqlite,REAL,float,2,0.30000000000000004,csv,changed,,,
+main,sqlite,REAL,float,3,1.7976931348623157e+308,toolbox,exact,exact,exact,exact
+main,sqlite,REAL,float,3,1.7976931348623157e+308,dbhub,exact,exact,exact,exact
+main,sqlite,REAL,float,3,1.7976931348623157e+308,dbjson,exact,exact,exact,exact
+main,sqlite,REAL,float,3,1.7976931348623157e+308,pandas_json,exact,exact,exact,exact
+main,sqlite,REAL,float,3,1.7976931348623157e+308,pandas_md,changed,,,
+main,sqlite,REAL,float,3,1.7976931348623157e+308,csv,exact,,,
+main,sqlite,REAL,float,4,5e-324,toolbox,exact,exact,exact,exact
+main,sqlite,REAL,float,4,5e-324,dbhub,exact,exact,exact,exact
+main,sqlite,REAL,float,4,5e-324,dbjson,exact,exact,exact,exact
+main,sqlite,REAL,float,4,5e-324,pandas_json,changed,changed,changed,changed
+main,sqlite,REAL,float,4,5e-324,pandas_md,exact,,,
+main,sqlite,REAL,float,4,5e-324,csv,exact,,,
+main,sqlite,REAL,float,5,Infinity,toolbox,error,error,error,error
+main,sqlite,REAL,float,5,Infinity,dbhub,changed,changed,changed,changed
+main,sqlite,REAL,float,5,Infinity,dbjson,changed,changed,changed,changed
+main,sqlite,REAL,float,5,Infinity,pandas_json,changed,changed,changed,changed
+main,sqlite,REAL,float,5,Infinity,pandas_md,exact,,,
+main,sqlite,REAL,float,5,Infinity,csv,exact,,,
+main,sqlite,REAL,float,6,-Infinity,toolbox,error,error,error,error
+main,sqlite,REAL,float,6,-Infinity,dbhub,changed,changed,changed,changed
+main,sqlite,REAL,float,6,-Infinity,dbjson,changed,changed,changed,changed
+main,sqlite,REAL,float,6,-Infinity,pandas_json,changed,changed,changed,changed
+main,sqlite,REAL,float,6,-Infinity,pandas_md,exact,,,
+main,sqlite,REAL,float,6,-Infinity,csv,exact,,,
+main,sqlite,DATE,date,1,2024-03-01,toolbox,form,form,form,form
+main,sqlite,DATE,date,1,2024-03-01,dbhub,exact,exact,exact,exact
+main,sqlite,DATE,date,1,2024-03-01,dbjson,exact,exact,exact,exact
+main,sqlite,DATE,date,1,2024-03-01,pandas_json,exact,exact,exact,exact
+main,sqlite,DATE,date,1,2024-03-01,pandas_md,exact,,,
+main,sqlite,DATE,date,1,2024-03-01,csv,exact,,,
+main,sqlite,DATE,date,2,0001-01-01,toolbox,form,form,form,form
+main,sqlite,DATE,date,2,0001-01-01,dbhub,exact,exact,exact,exact
+main,sqlite,DATE,date,2,0001-01-01,dbjson,exact,exact,exact,exact
+main,sqlite,DATE,date,2,0001-01-01,pandas_json,exact,exact,exact,exact
+main,sqlite,DATE,date,2,0001-01-01,pandas_md,exact,,,
+main,sqlite,DATE,date,2,0001-01-01,csv,exact,,,
+main,sqlite,DATE,date,3,9999-12-31,toolbox,form,form,form,form
+main,sqlite,DATE,date,3,9999-12-31,dbhub,exact,exact,exact,exact
+main,sqlite,DATE,date,3,9999-12-31,dbjson,exact,exact,exact,exact
+main,sqlite,DATE,date,3,9999-12-31,pandas_json,exact,exact,exact,exact
+main,sqlite,DATE,date,3,9999-12-31,pandas_md,exact,,,
+main,sqlite,DATE,date,3,9999-12-31,csv,exact,,,
+main,sqlite,DATETIME,ts,1,2024-03-01 12:34:56,toolbox,form,form,form,form
+main,sqlite,DATETIME,ts,1,2024-03-01 12:34:56,dbhub,exact,exact,exact,exact
+main,sqlite,DATETIME,ts,1,2024-03-01 12:34:56,dbjson,exact,exact,exact,exact
+main,sqlite,DATETIME,ts,1,2024-03-01 12:34:56,pandas_json,exact,exact,exact,exact
+main,sqlite,DATETIME,ts,1,2024-03-01 12:34:56,pandas_md,exact,,,
+main,sqlite,DATETIME,ts,1,2024-03-01 12:34:56,csv,exact,,,
+main,sqlite,DATETIME,ts,2,2024-03-01 12:34:56.123456,toolbox,form,form,form,form
+main,sqlite,DATETIME,ts,2,2024-03-01 12:34:56.123456,dbhub,exact,exact,exact,exact
+main,sqlite,DATETIME,ts,2,2024-03-01 12:34:56.123456,dbjson,exact,exact,exact,exact
+main,sqlite,DATETIME,ts,2,2024-03-01 12:34:56.123456,pandas_json,exact,exact,exact,exact
+main,sqlite,DATETIME,ts,2,2024-03-01 12:34:56.123456,pandas_md,exact,,,
+main,sqlite,DATETIME,ts,2,2024-03-01 12:34:56.123456,csv,exact,,,
+main,sqlite,BLOB,bytes,1,48656c6c6f,toolbox,form,form,form,form
+main,sqlite,BLOB,bytes,1,48656c6c6f,dbhub,form,form,form,form
+main,sqlite,BLOB,bytes,1,48656c6c6f,dbjson,error,error,error,error
+main,sqlite,BLOB,bytes,1,48656c6c6f,pandas_json,form,form,form,form
+main,sqlite,BLOB,bytes,1,48656c6c6f,pandas_md,form,,,
+main,sqlite,BLOB,bytes,1,48656c6c6f,csv,form,,,
+main,sqlite,BLOB,bytes,2,deadbeef,toolbox,form,form,form,form
+main,sqlite,BLOB,bytes,2,deadbeef,dbhub,form,form,form,form
+main,sqlite,BLOB,bytes,2,deadbeef,dbjson,error,error,error,error
+main,sqlite,BLOB,bytes,2,deadbeef,pandas_json,error,error,error,error
+main,sqlite,BLOB,bytes,2,deadbeef,pandas_md,form,,,
+main,sqlite,BLOB,bytes,2,deadbeef,csv,form,,,
+main,sqlite,BLOB,bytes,3,00,toolbox,form,form,form,form
+main,sqlite,BLOB,bytes,3,00,dbhub,form,form,form,form
+main,sqlite,BLOB,bytes,3,00,dbjson,error,error,error,error
+main,sqlite,BLOB,bytes,3,00,pandas_json,form,form,form,form
+main,sqlite,BLOB,bytes,3,00,pandas_md,form,,,
+main,sqlite,BLOB,bytes,3,00,csv,form,,,
+main,sqlite,BLOB,bytes,4,,toolbox,form,form,form,form
+main,sqlite,BLOB,bytes,4,,dbhub,form,form,form,form
+main,sqlite,BLOB,bytes,4,,dbjson,error,error,error,error
+main,sqlite,BLOB,bytes,4,,pandas_json,form,form,form,form
+main,sqlite,BLOB,bytes,4,,pandas_md,form,,,
+main,sqlite,BLOB,bytes,4,,csv,form,,,
+main,sqlite,BOOLEAN,bool,1,true,toolbox,form,form,form,form
+main,sqlite,BOOLEAN,bool,1,true,dbhub,form,form,form,form
+main,sqlite,BOOLEAN,bool,1,true,dbjson,form,form,form,form
+main,sqlite,BOOLEAN,bool,1,true,pandas_json,form,form,form,form
+main,sqlite,BOOLEAN,bool,1,true,pandas_md,form,,,
+main,sqlite,BOOLEAN,bool,1,true,csv,form,,,
+main,sqlite,BOOLEAN,bool,2,false,toolbox,form,form,form,form
+main,sqlite,BOOLEAN,bool,2,false,dbhub,form,form,form,form
+main,sqlite,BOOLEAN,bool,2,false,dbjson,form,form,form,form
+main,sqlite,BOOLEAN,bool,2,false,pandas_json,form,form,form,form
+main,sqlite,BOOLEAN,bool,2,false,pandas_md,form,,,
+main,sqlite,BOOLEAN,bool,2,false,csv,form,,,
+main,sqlite,TEXT,text,1,00123,toolbox,exact,exact,exact,exact
+main,sqlite,TEXT,text,1,00123,dbhub,exact,exact,exact,exact
+main,sqlite,TEXT,text,1,00123,dbjson,exact,exact,exact,exact
+main,sqlite,TEXT,text,1,00123,pandas_json,exact,exact,exact,exact
+main,sqlite,TEXT,text,1,00123,pandas_md,exact,,,
+main,sqlite,TEXT,text,1,00123,csv,changed,,,
+main,sqlite,TEXT,text,2,NA,toolbox,exact,exact,exact,exact
+main,sqlite,TEXT,text,2,NA,dbhub,exact,exact,exact,exact
+main,sqlite,TEXT,text,2,NA,dbjson,exact,exact,exact,exact
+main,sqlite,TEXT,text,2,NA,pandas_json,exact,exact,exact,exact
+main,sqlite,TEXT,text,2,NA,pandas_md,exact,,,
+main,sqlite,TEXT,text,2,NA,csv,changed,,,
+main,sqlite,TEXT,text,3,1E10,toolbox,changed,changed,changed,changed
+main,sqlite,TEXT,text,3,1E10,dbhub,exact,exact,exact,exact
+main,sqlite,TEXT,text,3,1E10,dbjson,exact,exact,exact,exact
+main,sqlite,TEXT,text,3,1E10,pandas_json,exact,exact,exact,exact
+main,sqlite,TEXT,text,3,1E10,pandas_md,changed,,,
+main,sqlite,TEXT,text,3,1E10,csv,changed,,,
+main,sqlite,TEXT,text,4,true,toolbox,changed,changed,changed,changed
+main,sqlite,TEXT,text,4,true,dbhub,exact,exact,exact,exact
+main,sqlite,TEXT,text,4,true,dbjson,exact,exact,exact,exact
+main,sqlite,TEXT,text,4,true,pandas_json,exact,exact,exact,exact
+main,sqlite,TEXT,text,4,true,pandas_md,exact,,,
+main,sqlite,TEXT,text,4,true,csv,changed,,,
+main,sqlite,TEXT,text,5,null,toolbox,changed,changed,changed,changed
+main,sqlite,TEXT,text,5,null,dbhub,exact,exact,exact,exact
+main,sqlite,TEXT,text,5,null,dbjson,exact,exact,exact,exact
+main,sqlite,TEXT,text,5,null,pandas_json,exact,exact,exact,exact
+main,sqlite,TEXT,text,5,null,pandas_md,exact,,,
+main,sqlite,TEXT,text,5,null,csv,changed,,,
+main,sqlite,TEXT,text,6,,toolbox,exact,exact,exact,exact
+main,sqlite,TEXT,text,6,,dbhub,exact,exact,exact,exact
+main,sqlite,TEXT,text,6,,dbjson,exact,exact,exact,exact
+main,sqlite,TEXT,text,6,,pandas_json,exact,exact,exact,exact
+main,sqlite,TEXT,text,6,,pandas_md,exact,,,
+main,sqlite,TEXT,text,6,,csv,exact,,,
+main,sqlite,TEXT,text,7,  pad ,toolbox,exact,exact,exact,exact
+main,sqlite,TEXT,text,7,  pad ,dbhub,exact,exact,exact,exact
+main,sqlite,TEXT,text,7,  pad ,dbjson,exact,exact,exact,exact
+main,sqlite,TEXT,text,7,  pad ,pandas_json,exact,exact,exact,exact
+main,sqlite,TEXT,text,7,  pad ,pandas_md,changed,,,
+main,sqlite,TEXT,text,7,  pad ,csv,exact,,,
+main,sqlite,TEXT,text,8,\u65e5\u672c\U0001f600,toolbox,exact,exact,exact,exact
+main,sqlite,TEXT,text,8,\u65e5\u672c\U0001f600,dbhub,exact,exact,exact,exact
+main,sqlite,TEXT,text,8,\u65e5\u672c\U0001f600,dbjson,exact,exact,exact,exact
+main,sqlite,TEXT,text,8,\u65e5\u672c\U0001f600,pandas_json,exact,exact,exact,exact
+main,sqlite,TEXT,text,8,\u65e5\u672c\U0001f600,pandas_md,exact,,,
+main,sqlite,TEXT,text,8,\u65e5\u672c\U0001f600,csv,exact,,,
+main,sqlite,TEXT,text,9,a\nb,toolbox,exact,exact,exact,exact
+main,sqlite,TEXT,text,9,a\nb,dbhub,exact,exact,exact,exact
+main,sqlite,TEXT,text,9,a\nb,dbjson,exact,exact,exact,exact
+main,sqlite,TEXT,text,9,a\nb,pandas_json,exact,exact,exact,exact
+main,sqlite,TEXT,text,9,a\nb,pandas_md,changed,,,
+main,sqlite,TEXT,text,9,a\nb,csv,exact,,,
+main,sqlite,TEXT,text,10,"He said ""hi"", ok",toolbox,exact,exact,exact,exact
+main,sqlite,TEXT,text,10,"He said ""hi"", ok",dbhub,exact,exact,exact,exact
+main,sqlite,TEXT,text,10,"He said ""hi"", ok",dbjson,exact,exact,exact,exact
+main,sqlite,TEXT,text,10,"He said ""hi"", ok",pandas_json,exact,exact,exact,exact
+main,sqlite,TEXT,text,10,"He said ""hi"", ok",pandas_md,exact,,,
+main,sqlite,TEXT,text,10,"He said ""hi"", ok",csv,exact,,,
+main,sqlite,TEXT,text,11,a\x00b,toolbox,exact,exact,exact,exact
+main,sqlite,TEXT,text,11,a\x00b,dbhub,exact,exact,exact,exact
+main,sqlite,TEXT,text,11,a\x00b,dbjson,exact,exact,exact,exact
+main,sqlite,TEXT,text,11,a\x00b,pandas_json,exact,exact,exact,exact
+main,sqlite,TEXT,text,11,a\x00b,pandas_md,exact,,,
+main,sqlite,TEXT,text,11,a\x00b,csv,exact,,,
+main,sqlite,INTEGER,null,1,NULL,toolbox,exact,exact,exact,exact
+main,sqlite,INTEGER,null,1,NULL,dbhub,exact,exact,exact,exact
+main,sqlite,INTEGER,null,1,NULL,dbjson,exact,exact,exact,exact
+main,sqlite,INTEGER,null,1,NULL,pandas_json,exact,exact,exact,exact
+main,sqlite,INTEGER,null,1,NULL,pandas_md,form,,,
+main,sqlite,INTEGER,null,1,NULL,csv,form,,,
+east,postgres,date,date,1,2024-03-01,toolbox,form,form,form,form
+east,postgres,date,date,1,2024-03-01,dbhub,exact,exact,exact,exact
+east,postgres,date,date,1,2024-03-01,postgrest,exact,exact,exact,exact
+east,postgres,date,date,1,2024-03-01,dbjson,exact,exact,exact,exact
+east,postgres,date,date,1,2024-03-01,pandas_json,form,form,form,form
+east,postgres,date,date,1,2024-03-01,pandas_md,exact,,,
+east,postgres,date,date,1,2024-03-01,csv,exact,,,
+east,postgres,date,date,2,1969-12-31,toolbox,form,form,form,form
+east,postgres,date,date,2,1969-12-31,dbhub,exact,exact,exact,exact
+east,postgres,date,date,2,1969-12-31,postgrest,exact,exact,exact,exact
+east,postgres,date,date,2,1969-12-31,dbjson,exact,exact,exact,exact
+east,postgres,date,date,2,1969-12-31,pandas_json,form,form,form,form
+east,postgres,date,date,2,1969-12-31,pandas_md,exact,,,
+east,postgres,date,date,2,1969-12-31,csv,exact,,,
+east,postgres,date,date,3,0001-01-01,toolbox,form,form,form,form
+east,postgres,date,date,3,0001-01-01,dbhub,exact,exact,exact,exact
+east,postgres,date,date,3,0001-01-01,postgrest,exact,exact,exact,exact
+east,postgres,date,date,3,0001-01-01,dbjson,exact,exact,exact,exact
+east,postgres,date,date,3,0001-01-01,pandas_json,form,form,form,form
+east,postgres,date,date,3,0001-01-01,pandas_md,exact,,,
+east,postgres,date,date,3,0001-01-01,csv,exact,,,
+east,postgres,date,date,4,9999-12-31,toolbox,form,form,form,form
+east,postgres,date,date,4,9999-12-31,dbhub,exact,exact,exact,exact
+east,postgres,date,date,4,9999-12-31,postgrest,exact,exact,exact,exact
+east,postgres,date,date,4,9999-12-31,dbjson,exact,exact,exact,exact
+east,postgres,date,date,4,9999-12-31,pandas_json,form,form,form,form
+east,postgres,date,date,4,9999-12-31,pandas_md,exact,,,
+east,postgres,date,date,4,9999-12-31,csv,exact,,,
+east,postgres,date,date,5,infinity,toolbox,error,error,error,error
+east,postgres,date,date,5,infinity,dbhub,exact,exact,exact,exact
+east,postgres,date,date,5,infinity,postgrest,exact,exact,exact,exact
+east,postgres,date,date,5,infinity,dbjson,exact,exact,exact,exact
+east,postgres,date,date,5,infinity,pandas_json,error,error,error,error
+east,postgres,date,date,5,infinity,pandas_md,error,,,
+east,postgres,date,date,5,infinity,csv,exact,,,
+east,postgres,timestamp,ts,1,2024-03-01 12:34:56,toolbox,form,form,form,form
+east,postgres,timestamp,ts,1,2024-03-01 12:34:56,dbhub,exact,exact,exact,exact
+east,postgres,timestamp,ts,1,2024-03-01 12:34:56,postgrest,exact,exact,exact,exact
+east,postgres,timestamp,ts,1,2024-03-01 12:34:56,dbjson,exact,exact,exact,exact
+east,postgres,timestamp,ts,1,2024-03-01 12:34:56,pandas_json,form,form,form,form
+east,postgres,timestamp,ts,1,2024-03-01 12:34:56,pandas_md,exact,,,
+east,postgres,timestamp,ts,1,2024-03-01 12:34:56,csv,exact,,,
+east,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,toolbox,form,form,form,form
+east,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,dbhub,exact,exact,exact,exact
+east,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,postgrest,exact,exact,exact,exact
+east,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,dbjson,exact,exact,exact,exact
+east,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,pandas_json,changed,changed,changed,changed
+east,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,pandas_md,exact,,,
+east,postgres,timestamp,ts,2,2024-03-01 12:34:56.123456,csv,exact,,,
+east,postgres,timestamp,ts,3,2024-03-10 02:30:00,toolbox,form,form,form,form
+east,postgres,timestamp,ts,3,2024-03-10 02:30:00,dbhub,exact,exact,exact,exact
+east,postgres,timestamp,ts,3,2024-03-10 02:30:00,postgrest,exact,exact,exact,exact
+east,postgres,timestamp,ts,3,2024-03-10 02:30:00,dbjson,exact,exact,exact,exact
+east,postgres,timestamp,ts,3,2024-03-10 02:30:00,pandas_json,form,form,form,form
+east,postgres,timestamp,ts,3,2024-03-10 02:30:00,pandas_md,exact,,,
+east,postgres,timestamp,ts,3,2024-03-10 02:30:00,csv,exact,,,
+east,postgres,timestamp,ts,4,0001-01-01 00:00:00,toolbox,form,form,form,form
+east,postgres,timestamp,ts,4,0001-01-01 00:00:00,dbhub,exact,exact,exact,exact
+east,postgres,timestamp,ts,4,0001-01-01 00:00:00,postgrest,exact,exact,exact,exact
+east,postgres,timestamp,ts,4,0001-01-01 00:00:00,dbjson,exact,exact,exact,exact
+east,postgres,timestamp,ts,4,0001-01-01 00:00:00,pandas_json,form,form,form,form
+east,postgres,timestamp,ts,4,0001-01-01 00:00:00,pandas_md,exact,,,
+east,postgres,timestamp,ts,4,0001-01-01 00:00:00,csv,exact,,,
+east,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,toolbox,form,form,form,form
+east,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,dbhub,exact,exact,exact,exact
+east,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,postgrest,exact,exact,exact,exact
+east,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,dbjson,exact,exact,exact,exact
+east,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,pandas_json,changed,changed,changed,changed
+east,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,pandas_md,exact,,,
+east,postgres,timestamp,ts,5,9999-12-31 23:59:59.999999,csv,exact,,,
+east,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,toolbox,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,dbhub,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,postgrest,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,dbjson,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,pandas_json,form,form,form,form
+east,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,pandas_md,exact,,,
+east,postgres,timestamptz,tstz,1,2024-03-01 12:34:56+00,csv,exact,,,
+east,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,toolbox,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,dbhub,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,postgrest,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,dbjson,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,pandas_json,changed,changed,changed,changed
+east,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,pandas_md,exact,,,
+east,postgres,timestamptz,tstz,2,2024-03-01 12:34:56.123456+00,csv,exact,,,
+east,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,toolbox,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,dbhub,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,postgrest,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,dbjson,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,pandas_json,form,form,form,form
+east,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,pandas_md,exact,,,
+east,postgres,timestamptz,tstz,3,2024-03-02 07:30:00+00,csv,exact,,,
+east,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,toolbox,changed,changed,changed,changed
+east,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,dbhub,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,postgrest,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,dbjson,exact,exact,exact,exact
+east,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,pandas_json,form,form,form,form
+east,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,pandas_md,exact,,,
+east,postgres,timestamptz,tstz,4,1880-01-01 00:00:00+00,csv,exact,,,
+east,postgres,time,time,1,12:34:56,toolbox,form,form,form,form
+east,postgres,time,time,1,12:34:56,dbhub,exact,exact,exact,exact
+east,postgres,time,time,1,12:34:56,postgrest,exact,exact,exact,exact
+east,postgres,time,time,1,12:34:56,dbjson,exact,exact,exact,exact
+east,postgres,time,time,1,12:34:56,pandas_json,exact,exact,exact,exact
+east,postgres,time,time,1,12:34:56,pandas_md,exact,,,
+east,postgres,time,time,1,12:34:56,csv,exact,,,
+east,postgres,time,time,2,12:34:56.123456,toolbox,form,form,form,form
+east,postgres,time,time,2,12:34:56.123456,dbhub,exact,exact,exact,exact
+east,postgres,time,time,2,12:34:56.123456,postgrest,exact,exact,exact,exact
+east,postgres,time,time,2,12:34:56.123456,dbjson,exact,exact,exact,exact
+east,postgres,time,time,2,12:34:56.123456,pandas_json,exact,exact,exact,exact
+east,postgres,time,time,2,12:34:56.123456,pandas_md,exact,,,
+east,postgres,time,time,2,12:34:56.123456,csv,exact,,,
+east,postgres,time,time,3,24:00:00,toolbox,form,form,form,form
+east,postgres,time,time,3,24:00:00,dbhub,exact,exact,exact,exact
+east,postgres,time,time,3,24:00:00,postgrest,exact,exact,exact,exact
+east,postgres,time,time,3,24:00:00,dbjson,exact,exact,exact,exact
+east,postgres,time,time,3,24:00:00,pandas_json,error,error,error,error
+east,postgres,time,time,3,24:00:00,pandas_md,error,,,
+east,postgres,time,time,3,24:00:00,csv,exact,,,
+east,mariadb,DATE,date,1,2024-03-01,toolbox,form,form,form,form
+east,mariadb,DATE,date,1,2024-03-01,dbhub,changed,changed,changed,changed
+east,mariadb,DATE,date,1,2024-03-01,dbjson,exact,exact,exact,exact
+east,mariadb,DATE,date,1,2024-03-01,pandas_json,form,form,form,form
+east,mariadb,DATE,date,1,2024-03-01,pandas_md,exact,,,
+east,mariadb,DATE,date,1,2024-03-01,csv,exact,,,
+east,mariadb,DATE,date,2,1969-12-31,toolbox,form,form,form,form
+east,mariadb,DATE,date,2,1969-12-31,dbhub,changed,changed,changed,changed
+east,mariadb,DATE,date,2,1969-12-31,dbjson,exact,exact,exact,exact
+east,mariadb,DATE,date,2,1969-12-31,pandas_json,form,form,form,form
+east,mariadb,DATE,date,2,1969-12-31,pandas_md,exact,,,
+east,mariadb,DATE,date,2,1969-12-31,csv,exact,,,
+east,mariadb,DATE,date,3,0001-01-01,toolbox,form,form,form,form
+east,mariadb,DATE,date,3,0001-01-01,dbhub,changed,changed,changed,changed
+east,mariadb,DATE,date,3,0001-01-01,dbjson,exact,exact,exact,exact
+east,mariadb,DATE,date,3,0001-01-01,pandas_json,form,form,form,form
+east,mariadb,DATE,date,3,0001-01-01,pandas_md,exact,,,
+east,mariadb,DATE,date,3,0001-01-01,csv,exact,,,
+east,mariadb,DATE,date,4,9999-12-31,toolbox,form,form,form,form
+east,mariadb,DATE,date,4,9999-12-31,dbhub,changed,changed,changed,changed
+east,mariadb,DATE,date,4,9999-12-31,dbjson,exact,exact,exact,exact
+east,mariadb,DATE,date,4,9999-12-31,pandas_json,form,form,form,form
+east,mariadb,DATE,date,4,9999-12-31,pandas_md,exact,,,
+east,mariadb,DATE,date,4,9999-12-31,csv,exact,,,
+east,mariadb,DATETIME(6),ts,1,2024-03-01 12:34:56,toolbox,form,form,form,form
+east,mariadb,DATETIME(6),ts,1,2024-03-01 12:34:56,dbhub,changed,changed,changed,changed
+east,mariadb,DATETIME(6),ts,1,2024-03-01 12:34:56,dbjson,exact,exact,exact,exact
+east,mariadb,DATETIME(6),ts,1,2024-03-01 12:34:56,pandas_json,form,form,form,form
+east,mariadb,DATETIME(6),ts,1,2024-03-01 12:34:56,pandas_md,exact,,,
+east,mariadb,DATETIME(6),ts,1,2024-03-01 12:34:56,csv,exact,,,
+east,mariadb,DATETIME(6),ts,2,2024-03-01 12:34:56.123456,toolbox,form,form,form,form
+east,mariadb,DATETIME(6),ts,2,2024-03-01 12:34:56.123456,dbhub,changed,changed,changed,changed
+east,mariadb,DATETIME(6),ts,2,2024-03-01 12:34:56.123456,dbjson,exact,exact,exact,exact
+east,mariadb,DATETIME(6),ts,2,2024-03-01 12:34:56.123456,pandas_json,changed,changed,changed,changed
+east,mariadb,DATETIME(6),ts,2,2024-03-01 12:34:56.123456,pandas_md,exact,,,
+east,mariadb,DATETIME(6),ts,2,2024-03-01 12:34:56.123456,csv,exact,,,
+east,mariadb,DATETIME(6),ts,3,2024-03-10 02:30:00,toolbox,form,form,form,form
+east,mariadb,DATETIME(6),ts,3,2024-03-10 02:30:00,dbhub,changed,changed,changed,changed
+east,mariadb,DATETIME(6),ts,3,2024-03-10 02:30:00,dbjson,exact,exact,exact,exact
+east,mariadb,DATETIME(6),ts,3,2024-03-10 02:30:00,pandas_json,form,form,form,form
+east,mariadb,DATETIME(6),ts,3,2024-03-10 02:30:00,pandas_md,exact,,,
+east,mariadb,DATETIME(6),ts,3,2024-03-10 02:30:00,csv,exact,,,
+east,mariadb,DATETIME(6),ts,4,9999-12-31 23:59:59.999999,toolbox,form,form,form,form
+east,mariadb,DATETIME(6),ts,4,9999-12-31 23:59:59.999999,dbhub,changed,changed,changed,changed
+east,mariadb,DATETIME(6),ts,4,9999-12-31 23:59:59.999999,dbjson,exact,exact,exact,exact
+east,mariadb,DATETIME(6),ts,4,9999-12-31 23:59:59.999999,pandas_json,changed,changed,changed,changed
+east,mariadb,DATETIME(6),ts,4,9999-12-31 23:59:59.999999,pandas_md,exact,,,
+east,mariadb,DATETIME(6),ts,4,9999-12-31 23:59:59.999999,csv,exact,,,
+east,mariadb,TIMESTAMP(6),tstz,1,2024-03-01 12:34:56+00,toolbox,exact,exact,exact,exact
+east,mariadb,TIMESTAMP(6),tstz,1,2024-03-01 12:34:56+00,dbhub,changed,changed,changed,changed
+east,mariadb,TIMESTAMP(6),tstz,1,2024-03-01 12:34:56+00,dbjson,form,form,form,form
+east,mariadb,TIMESTAMP(6),tstz,1,2024-03-01 12:34:56+00,pandas_json,form,form,form,form
+east,mariadb,TIMESTAMP(6),tstz,1,2024-03-01 12:34:56+00,pandas_md,form,,,
+east,mariadb,TIMESTAMP(6),tstz,1,2024-03-01 12:34:56+00,csv,form,,,
+east,mariadb,TIMESTAMP(6),tstz,2,2024-03-01 12:34:56.123456+00,toolbox,exact,exact,exact,exact
+east,mariadb,TIMESTAMP(6),tstz,2,2024-03-01 12:34:56.123456+00,dbhub,changed,changed,changed,changed
+east,mariadb,TIMESTAMP(6),tstz,2,2024-03-01 12:34:56.123456+00,dbjson,form,form,form,form
+east,mariadb,TIMESTAMP(6),tstz,2,2024-03-01 12:34:56.123456+00,pandas_json,changed,changed,changed,changed
+east,mariadb,TIMESTAMP(6),tstz,2,2024-03-01 12:34:56.123456+00,pandas_md,form,,,
+east,mariadb,TIMESTAMP(6),tstz,2,2024-03-01 12:34:56.123456+00,csv,form,,,
+east,mariadb,TIME(6),time,1,12:34:56,toolbox,exact,exact,exact,exact
+east,mariadb,TIME(6),time,1,12:34:56,dbhub,exact,exact,exact,exact
+east,mariadb,TIME(6),time,1,12:34:56,dbjson,exact,exact,exact,exact
+east,mariadb,TIME(6),time,1,12:34:56,pandas_json,form,form,form,form
+east,mariadb,TIME(6),time,1,12:34:56,pandas_md,form,,,
+east,mariadb,TIME(6),time,1,12:34:56,csv,exact,,,
+east,mariadb,TIME(6),time,2,12:34:56.123456,toolbox,exact,exact,exact,exact
+east,mariadb,TIME(6),time,2,12:34:56.123456,dbhub,exact,exact,exact,exact
+east,mariadb,TIME(6),time,2,12:34:56.123456,dbjson,exact,exact,exact,exact
+east,mariadb,TIME(6),time,2,12:34:56.123456,pandas_json,changed,changed,changed,changed
+east,mariadb,TIME(6),time,2,12:34:56.123456,pandas_md,form,,,
+east,mariadb,TIME(6),time,2,12:34:56.123456,csv,exact,,,
+east,mariadb,TIME(6),time,3,838:59:59,toolbox,exact,exact,exact,exact
+east,mariadb,TIME(6),time,3,838:59:59,dbhub,exact,exact,exact,exact
+east,mariadb,TIME(6),time,3,838:59:59,dbjson,exact,exact,exact,exact
+east,mariadb,TIME(6),time,3,838:59:59,pandas_json,form,form,form,form
+east,mariadb,TIME(6),time,3,838:59:59,pandas_md,form,,,
+east,mariadb,TIME(6),time,3,838:59:59,csv,form,,,
+east,mariadb,TIME(6),time,4,-01:00:00,toolbox,exact,exact,exact,exact
+east,mariadb,TIME(6),time,4,-01:00:00,dbhub,exact,exact,exact,exact
+east,mariadb,TIME(6),time,4,-01:00:00,dbjson,exact,exact,exact,exact
+east,mariadb,TIME(6),time,4,-01:00:00,pandas_json,form,form,form,form
+east,mariadb,TIME(6),time,4,-01:00:00,pandas_md,form,,,
+east,mariadb,TIME(6),time,4,-01:00:00,csv,form,,,
+east,sqlite,DATE,date,1,2024-03-01,toolbox,form,form,form,form
+east,sqlite,DATE,date,1,2024-03-01,dbhub,exact,exact,exact,exact
+east,sqlite,DATE,date,1,2024-03-01,dbjson,exact,exact,exact,exact
+east,sqlite,DATE,date,1,2024-03-01,pandas_json,exact,exact,exact,exact
+east,sqlite,DATE,date,1,2024-03-01,pandas_md,exact,,,
+east,sqlite,DATE,date,1,2024-03-01,csv,exact,,,
+east,sqlite,DATE,date,2,0001-01-01,toolbox,form,form,form,form
+east,sqlite,DATE,date,2,0001-01-01,dbhub,exact,exact,exact,exact
+east,sqlite,DATE,date,2,0001-01-01,dbjson,exact,exact,exact,exact
+east,sqlite,DATE,date,2,0001-01-01,pandas_json,exact,exact,exact,exact
+east,sqlite,DATE,date,2,0001-01-01,pandas_md,exact,,,
+east,sqlite,DATE,date,2,0001-01-01,csv,exact,,,
+east,sqlite,DATE,date,3,9999-12-31,toolbox,form,form,form,form
+east,sqlite,DATE,date,3,9999-12-31,dbhub,exact,exact,exact,exact
+east,sqlite,DATE,date,3,9999-12-31,dbjson,exact,exact,exact,exact
+east,sqlite,DATE,date,3,9999-12-31,pandas_json,exact,exact,exact,exact
+east,sqlite,DATE,date,3,9999-12-31,pandas_md,exact,,,
+east,sqlite,DATE,date,3,9999-12-31,csv,exact,,,
+east,sqlite,DATETIME,ts,1,2024-03-01 12:34:56,toolbox,form,form,form,form
+east,sqlite,DATETIME,ts,1,2024-03-01 12:34:56,dbhub,exact,exact,exact,exact
+east,sqlite,DATETIME,ts,1,2024-03-01 12:34:56,dbjson,exact,exact,exact,exact
+east,sqlite,DATETIME,ts,1,2024-03-01 12:34:56,pandas_json,exact,exact,exact,exact
+east,sqlite,DATETIME,ts,1,2024-03-01 12:34:56,pandas_md,exact,,,
+east,sqlite,DATETIME,ts,1,2024-03-01 12:34:56,csv,exact,,,
+east,sqlite,DATETIME,ts,2,2024-03-01 12:34:56.123456,toolbox,form,form,form,form
+east,sqlite,DATETIME,ts,2,2024-03-01 12:34:56.123456,dbhub,exact,exact,exact,exact
+east,sqlite,DATETIME,ts,2,2024-03-01 12:34:56.123456,dbjson,exact,exact,exact,exact
+east,sqlite,DATETIME,ts,2,2024-03-01 12:34:56.123456,pandas_json,exact,exact,exact,exact
+east,sqlite,DATETIME,ts,2,2024-03-01 12:34:56.123456,pandas_md,exact,,,
+east,sqlite,DATETIME,ts,2,2024-03-01 12:34:56.123456,csv,exact,,,
