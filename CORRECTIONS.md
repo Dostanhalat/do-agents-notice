@@ -1,19 +1,36 @@
-# Corrections after the first run
+# Corrections
 
-The first run of Part 1 was on 2026-12-21, after the predictions were committed. I then read every value labeled changed and found six comparison rules that were too strict. These corrections were made after seeing the data. All of them turn a "changed" into "form" or "exact". None goes the other way. The raw replies are untouched and part1/results/RESULTS-as-run.md keeps the original scores.
+Found while reading the answers after grading. The original scripts and results stay as they were committed.
 
-1. MariaDB FLOAT 16777216. MariaDB itself shows this value as 16777200. The pipes repeated what the database says, so this was a mistake in my test value.
-2. pandas prints a time or an interval as a number of microseconds. The value can be recovered.
-3. Ranges sent as an object with bounds or with a space added. The value can be recovered.
-4. Toolbox sends the largest unsigned BIGINT as base64 of its digits. The value can be recovered.
-5. Infinity written as inf or as 9.0e+999. The value can be recovered.
-6. SQLite text that arrives without quotes but with the same characters.
+## Schema test: 28 of 100 is too high
 
-26 labels changed. P1 and P7 have the same outcome before and after.
+What the notes complain about on the 28 real errors the model flagged when it was shown ranges:
 
-## Limits
+| The note is about | Flags |
+|---|---|
+| the changed value | 15 |
+| the changed value plus something else | 4 |
+| only 5 of 1,000 rows being shown | 8 |
+| unclear | 1 |
 
-- The matrix is made of edge values on purpose. The share of values that change here says nothing about how often real data changes. That is Part 2.
-- P1 holds with exactly the 3 kinds it needed.
-- In P7 every change came from a parameter declared as float. Integer and string parameters arrived exact. DBHub refuses integers above 2^53 with an error, which is safe but means they cannot be sent that way.
-- MariaDB stands in for MySQL.
+The range line said invoices go from 1001 to 2000 while the question showed 5 of them. The model asked where the rest was, which has nothing to do with the error. All 6 false alarms on clean data were the same complaint. That is a flaw in the test, only on the 20 invoice questions.
+
+Without those 20 questions:
+
+| Shown to the model | Real errors flagged | False alarms on clean data |
+|---|---|---|
+| types only | 2 of 80 | 0 of 80 |
+| types and ranges | 15 of 80 | 0 of 80 |
+
+The difference is 16 points (8 to 24), McNemar p = 0.0002. I left the invoices out after seeing the results, so this is not the planned analysis. The planned one is in schema/answers.
+
+Two questions also show a value outside the stated range (invoice_sum-4 and lookup_id-7), because the ranges covered the changed value but not the other rows.
+
+## Lookup questions: some wrong answers counted as right
+
+The script accepts a lookup answer if the right name appears anywhere in it. "Account X does not exist, account Y belongs to Paul Dubois" was counted as right.
+
+- Part 3: 6 of 800 answers. Same size errors go from 12 to 10 right with the plain prompt and from 13 to 10 with the check prompt. Benchmark errors go from 15 to 14 with the plain prompt. Clean and real data don't change.
+- Schema test: 3 of 487 answers. On real errors, types only goes from 2 to 1 right and no column info goes from 2 to 0.
+
+No count of flagged errors changes.
