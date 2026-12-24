@@ -2,7 +2,7 @@
 
 **Measuring Real Value Corruption Between Databases and LLMs**
 
-Matvii Lysytskyi, Santa Clara University. Work in progress, last updated December 23, 2026.
+Matthew Lysytskyi, Santa Clara University. Work in progress, last updated December 23, 2026.
 
 ## The question
 
