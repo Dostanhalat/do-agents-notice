@@ -54,7 +54,7 @@ What that looks like:
 - pandas turned the text `00123` into `123` and the text `NA` into an empty value. One missing value in an ID column turned the other IDs into numbers like `3e+17`.
 - PostgREST changed nothing in the text it returned.
 
-I sent fixes for two of these to DBHub. [bytebase/dbhub#618](https://github.com/bytebase/dbhub/pull/618) returns MySQL and MariaDB dates as stored and was merged on December 23, 2026. [bytebase/dbhub#617](https://github.com/bytebase/dbhub/pull/617) keeps large integers in JSON columns exact and is open.
+I sent fixes for two of these to DBHub. [bytebase/dbhub#618](https://github.com/bytebase/dbhub/pull/618) returns MySQL and MariaDB dates as stored. [bytebase/dbhub#617](https://github.com/bytebase/dbhub/pull/617) keeps large integers in JSON columns exact. Both were merged on December 23, 2026.
 
 Code and scores are in [part1](part1).
 
