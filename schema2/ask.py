@@ -1,13 +1,14 @@
 """Asks the questions of the second schema test.
 
     python3 ask.py --model gemma-4-31b-it --rpm 15 --limit 4     small test
-    python3 ask.py --model gemma-4-31b-it --rpm 15               full run, safe to stop and restart
+    python3 ask.py --model gemma-4-31b-it --rpm 20 --workers 10  full run, safe to stop and restart
 
 Order: 400 main questions (types and ranges, clean and real, shuffled together), then 200 with only the row counts.
 When the free daily limit is reached it waits for the reset (midnight Pacific) and goes on.
 The key is read from ~/.study_key. Only the standard library is needed. It won't start before predictions.json is filled in.
 """
-import argparse, json, os, random, sys, time, urllib.error, urllib.request
+import argparse, json, os, random, sys, threading, time, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -21,10 +22,14 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--model", required=True)
 ap.add_argument("--limit", type=int, default=0)
 ap.add_argument("--rpm", type=float, default=8, help="most requests per minute")
+ap.add_argument("--workers", type=int, default=1, help="questions asked at the same time")
 ap.add_argument("--fake", action="store_true", help="no model, checks the script")
 A = ap.parse_args()
 URL = os.environ.get("STUDY_URL", "https://generativelanguage.googleapis.com/v1beta") + f"/models/{A.model}:generateContent"
 KEY = "" if A.fake else open(os.path.expanduser("~/.study_key")).read().strip()
+
+
+problems = {}
 
 
 class DailyLimit(Exception):
@@ -40,7 +45,7 @@ def call(user):
         return '{"value": "42", "confidence": 90, "data_concern": "no", "note": ""}', 1, 1
     body = {"contents": [{"role": "user", "parts": [{"text": user}]}], "systemInstruction": {"parts": [{"text": SYSTEM}]}}
     req = urllib.request.Request(URL, data=json.dumps(body).encode(), headers={"content-type": "application/json", "x-goog-api-key": KEY})
-    with urllib.request.urlopen(req, timeout=180) as r:
+    with urllib.request.urlopen(req, timeout=90) as r:
         r = json.loads(r.read())
     u = r.get("usageMetadata", {})
     parts = r["candidates"][0].get("content", {}).get("parts", [])
@@ -57,11 +62,11 @@ def ask(user):
             if e.code == 429 and "PerDay" in msg:
                 raise DailyLimit
             if e.code in (400, 401, 403, 404):
-                say("stopping:", e.code, msg[:300])
-                sys.exit(1)
+                raise SystemExit(f"stopping: {e.code} {msg[:300]}")
             last = f"{e.code} {msg[:150]}"
         except Exception as e:
             last = repr(e)[:150]
+        problems[last[:40]] = problems.get(last[:40], 0) + 1
         time.sleep(min(60, 5 * 2 ** attempt))
     say("skipped one for now:", last)
 
@@ -93,34 +98,55 @@ say(f"{len(done)} saved already, {len(todo)} to ask")
 if A.limit:
     todo = todo[:A.limit]
 
-waits = n = 0
-with open(path, "a") as f:
-    for round_ in range(3):                               # later rounds retry what was skipped
-        left = []
-        for job, user in todo:
-            start = time.time()
-            while True:
-                try:
-                    got = ask(user)
-                    break
-                except DailyLimit:
-                    waits += 1
-                    if waits > 5:
-                        say("limit reached 6 times, stopping. Run the same command again tomorrow.")
-                        sys.exit(1)
-                    wait_for_reset()
-                    start = time.time()
-            if got is None:
-                left.append((job, user))
-                continue
+lock, pause = threading.Lock(), threading.Lock()
+state = {"n": 0, "next": 0.0, "resets": 0, "stop": None}
+
+
+def turn():
+    """Waits until the next request is allowed, so all workers together stay under --rpm."""
+    with lock:
+        at = max(time.time(), state["next"])
+        state["next"] = at + (0 if A.fake else 60 / A.rpm)
+    time.sleep(max(0, at - time.time()))
+
+
+def work(item):
+    job, user = item
+    while not state["stop"]:
+        seen = state["resets"]
+        turn()
+        try:
+            got = ask(user)
+        except DailyLimit:
+            with pause:                                   # one worker waits for all of them
+                if state["resets"] == seen:
+                    if seen >= 5:
+                        state["stop"] = "limit reached 6 times, stopping. Run the same command again tomorrow."
+                    else:
+                        wait_for_reset()
+                    state["resets"] += 1
+            continue
+        except SystemExit as e:
+            state["stop"] = str(e)
+            return item
+        if got is None:
+            return item
+        with lock:
             f.write(json.dumps({"job": job, "model": A.model, "time": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "text": got[0], "in": got[1], "out": got[2]}, ensure_ascii=False) + "\n")
             f.flush()
-            n += 1
-            if n % 25 == 0:
-                say(f"{len(done) + n} of {len(jobs)}")
-            if not A.fake:
-                time.sleep(max(0, 60 / A.rpm - (time.time() - start)))
-        todo = left
-        if not todo:
+            state["n"] += 1
+            if state["n"] % 25 == 0:
+                say(f"{len(done) + state['n']} of {len(jobs)}", f"retries so far: {problems}" if problems else "")
+        return None
+    return item
+
+
+with open(path, "a") as f:
+    for round_ in range(3):                               # later rounds retry what was skipped
+        with ThreadPoolExecutor(A.workers) as pool:
+            todo = [x for x in pool.map(work, todo) if x]
+        if not todo or state["stop"]:
             break
-say(f"finished: saved {n}, still missing {len(todo)}, {len(done) + n} of {len(jobs)} in total")
+if state["stop"]:
+    say(state["stop"])
+say(f"finished: saved {state['n']}, still missing {len(todo)}, {len(done) + state['n']} of {len(jobs)} in total")
