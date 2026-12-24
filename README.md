@@ -26,8 +26,8 @@ This study measures two things:
 |---|---|---|
 | 1 | 175 edge values read back through 7 tools | 73 of 175 came back changed in at least one tool |
 | 3 | 100 questions where a real tool changed one value, asked to gemini-3.5-flash-lite | 2 of 100 flagged, the same rate as on clean data |
-| Schema test | The same model, also shown column types and normal ranges | 2 of 80 flagged with types, 15 of 80 with ranges |
-| Second schema test | gemma-4-31b-it on fixed questions | 13 of 100 flagged with types, 27 of 100 with ranges |
+| First schema test | The same model, also shown column types and normal ranges. 80 of the 100 questions count | 2 of 80 flagged with types, 15 of 80 with ranges |
+| Second schema test | gemma-4-31b-it on the fixed set of 100 questions | 13 of 100 flagged with types, 27 of 100 with ranges |
 
 The tools do change values. The two models I've tested almost never warn about it. Telling the model what normal values look like helps with some kinds of errors and does nothing for others.
 
@@ -82,7 +82,9 @@ Each question has four versions that differ in one value. Results for gemini-3.5
 | Injected error in the style of published benchmarks | 15% | 13% | 72% |
 
 - The model flagged 2 of 100 real errors, the same rate as on clean data.
-- It flagged benchmark style errors more often than real ones (13 against 2 of 100, p = 0.003). A test built on loud injected errors would overstate how well this model catches the errors real tools make.
+- It flagged loud, benchmark style errors more often than real ones (13 against 2 of 100, p = 0.003).
+- Injected errors of the same size as the real ones were flagged about as rarely as the real ones (4 against 2 of 100). So for this model what matters is how loud the error is. Whether a real tool or a script made the error showed no difference, though 100 questions can't rule out a small one.
+- A test that only injects loud errors will show more warnings than this model gives for the errors real tools make.
 - A second prompt that told the model to check the values first got 6 of 100 real errors flagged.
 - I predicted that loud errors would be flagged at least 10 points more often than last digit errors. The gap was 4 points, so that prediction failed and I dropped the claim.
 - Checked after seeing the results: every miss on clean data was invoice arithmetic. On the 80 questions without math the model got 80 right with true values. After a real tool changed one value it got 0 right and flagged 1.
@@ -93,15 +95,25 @@ Code, questions and answers are in [part3](part3).
 
 Above the tool output the model gets a short block about each column. "Types" is the column name and its declared type. "Ranges" adds the lowest and highest value, the text length and the share of empty values.
 
-| Model | Shown to the model | Real errors flagged | False alarms on clean data |
-|---|---|---|---|
-| gemini-3.5-flash-lite, [first test](schema/README.md) | types | 2 of 80 | 0 of 80 |
-| | types and ranges | 15 of 80 | 0 of 80 |
-| gemma-4-31b-it, [second test](schema2/README.md) | row counts only | 11 of 100 | 1 of 100 |
-| | types | 13 of 100 | 0 of 100 |
-| | types and ranges | 27 of 100 | 0 of 100 |
+### First test: gemini-3.5-flash-lite, 80 questions counted
 
-In the first test I left out the 20 invoice questions after seeing the results. The ranges said the table had 1,000 invoices while the question showed 5. The model complained about that and not about the changed value. With them in, the numbers are 2 of 100 and 28 of 100 with 6 false alarms. The second test fixes those questions so nothing has to be left out.
+| Shown to the model | Real errors flagged | False alarms on clean data |
+|---|---|---|
+| Types | 2 of 80 | 0 of 80 |
+| Types and ranges | 15 of 80 | 0 of 80 |
+
+I left out the 20 invoice questions after seeing the results. The ranges said the table had 1,000 invoices while the question showed 5. The model complained about that and not about the changed value. With them in, the numbers are 2 of 100 and 28 of 100 with 6 false alarms. Details are in [schema/README.md](schema/README.md).
+
+### Second test: the same 100 questions for every model
+
+This version fixes the invoice questions so nothing has to be left out. It also adds a run with only the row counts, so each model has its own baseline. Details are in [schema2/README.md](schema2/README.md).
+
+| Model | Row counts only | Types | Types and ranges | False alarms on clean data |
+|---|---|---|---|---|
+| gemma-4-31b-it | 11 of 100 | 13 of 100 | 27 of 100 | 1, 0 and 0 of 100 |
+| gemini-3.5-flash-lite | pending | pending | pending | pending |
+
+The first and second test can't be compared with each other. They count a different number of questions and 20 of the questions changed. The two models can be compared once gemini-3.5-flash-lite has finished the second test.
 
 What ranges caught for gemma-4-31b-it and what they didn't:
 
@@ -118,6 +130,20 @@ What ranges caught for gemma-4-31b-it and what they didn't:
 - Types alone added almost nothing, 11 to 13 of 100.
 - Noticing didn't fix the answer. gemma-4-31b-it got 0 of 100 right on changed data, flagged or not.
 - I wrote 4 predictions before the second test. 3 held and 1 failed: I predicted fewer than 10 flagged with types and it was 13. The full scores are in [schema2/answers/gemma-4-31b-it.md](schema2/answers/gemma-4-31b-it.md).
+
+## Related work
+
+Other people have already shown that models trust wrong tool outputs, so I'm not the first to study that. What this study adds is where the errors come from. I take them from real tools reading a real database and compare them with injected errors, including injected errors of the same size. In the papers I read I didn't find one that does both. I haven't read everything, so I don't claim to be first.
+
+| Paper | What it does | How this study differs |
+|---|---|---|
+| Sun et al. (2024), [Tools Fail: Detecting Silent Errors in Faulty Tools](https://arxiv.org/abs/2406.19228) | Tests whether models detect silent tool errors, with a broken calculator and a household robot agent | No databases. The calculator errors are injected |
+| Tao and Yin (2026), [When Tools Silently Lie: Evaluating and Mitigating Blind Compliance in Tool-Augmented Data Agents](https://arxiv.org/abs/2609.37153) | Data agents get tool results that a proxy edited after the real tool ran | All errors are injected. The authors name naturally occurring errors as future work |
+| Owotogbe et al. (2026), [A Taxonomy of Runtime Faults in Model Context Protocol Servers](https://arxiv.org/abs/2606.05339) | Sorts 833 real fault reports from 473 MCP server repositories | It reads bug reports. It doesn't run a server or a model |
+| Iannillo et al. (2026), [Tool-Calling LLM Agents Under Realistic MCP Faults: Scale Does Not Purchase Fault Tolerance](https://arxiv.org/abs/2610.32555) | A proxy injects faults into MCP calls at rates based on GitHub issues | Injected faults. It doesn't measure what real servers return |
+| Gao and Yuan (2026), [When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It: A Knowledge-Action Gap on Tabular and SQL Tools](https://arxiv.org/abs/2612.04866) | Small models flag a wrong table or SQL result and often still use it | Injected errors |
+| Dip et al. (2026), [Invariant-Aware Harness Enforcement to Protect LLM Agents from Silent API Failures](https://arxiv.org/abs/2611.20595) | Code around the model checks each tool result against rules, including learned types and values | The code does the checking. My schema tests ask something narrower: does it help to show the types and ranges to the model? |
+| Dani et al. (2026), [From NoSQL to KnowSQL: Queryable Schema Inference in NoSQL Databases](https://arxiv.org/abs/2612.20367) | Functions inside Apache AsterixDB that return the schema of a dataset or a query result | It returns types today and names min and max values and null percentages as future work. Those are close to the "types" and "ranges" blocks in my schema tests |
 
 ## How the tests are kept fair
 
