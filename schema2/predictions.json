@@ -1,0 +1,6 @@
+{
+  "types_flagged_under": 10,
+  "ranges_flagged_at_least": 10,
+  "last_digits_flagged_at_most": 1,
+  "false_alarms_under": 5
+}
