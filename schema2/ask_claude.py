@@ -2,6 +2,7 @@
 
     python3 ask_claude.py --limit 4         small test
     python3 ask_claude.py --workers 4       full run, safe to stop and restart
+    python3 ask_claude.py --set even_ids    the control questions in even_ids instead
 
 Same questions, prompts, order and system prompt as ask.py. Every question is a new session in an empty folder
 with no tools, no settings, no project files and no memory. Uses the plan's limits, so it stops when they are reached.
@@ -19,17 +20,19 @@ ap.add_argument("--model", default="claude-sonnet-5-6")
 ap.add_argument("--effort", default="medium")
 ap.add_argument("--limit", type=int, default=0)
 ap.add_argument("--workers", type=int, default=4)
+ap.add_argument("--set", default="", help="folder with its own questions.jsonl and predictions.json")
 A = ap.parse_args()
+HERE = os.path.join(ROOT, A.set)
 
-if any(v is None for v in json.load(open(os.path.join(ROOT, "predictions.json"))).values()):
+if any(v is None for v in json.load(open(os.path.join(HERE, "predictions.json"))).values()):
     sys.exit("Fill in predictions.json first.")
-Q = [json.loads(l) for l in open(os.path.join(ROOT, "questions.jsonl"))]
-main = [(q, v, arm) for q in Q for v in ("clean", "real") for arm in ("types", "ranges")]
+Q = [json.loads(l) for l in open(os.path.join(HERE, "questions.jsonl"))]
+main = [(q, v, arm) for q in Q for v in q["output"] for arm in ("types", "ranges")]
 random.Random(11).shuffle(main)
-rows = [(q, v, "none") for q in Q for v in ("clean", "real")]
+rows = [] if A.set else [(q, v, "none") for q in Q for v in q["output"]]
 random.Random(12).shuffle(rows)
 jobs = [(f"{q['qid']}|{v}|{arm}", prompt(q, v, arm)) for q, v, arm in main + rows]
-path = os.path.join(ROOT, "answers", A.model + ".jsonl")
+path = os.path.join(HERE, "answers", A.model + ".jsonl")
 done = {json.loads(l)["job"] for l in open(path)} if os.path.exists(path) else set()
 todo = [j for j in jobs if j[0] not in done]
 EMPTY = tempfile.mkdtemp(prefix="study-")
