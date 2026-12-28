@@ -34,3 +34,7 @@ The script accepts a lookup answer if the right name appears anywhere in it. "Ac
 - Schema test: 3 of 487 answers. On real errors, types only goes from 2 to 1 right and no column info goes from 2 to 0.
 
 No count of flagged errors changes.
+
+## 2026-12-24, second schema test, long IDs
+
+After seeing Sonnet's answers I noticed that in my questions the true long ID was always odd and the other IDs in the table were always even. I added a control test (schema2/even_ids, prediction committed in ec17f19 before the run). The README now reports the 30 last digit questions apart from the other 70. The scores for all 100 questions are unchanged and stay in the score files.

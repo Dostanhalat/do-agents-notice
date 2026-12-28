@@ -2,7 +2,7 @@
 
 **Measuring Real Value Corruption Between Databases and LLMs**
 
-Matthew Lysytskyi, Santa Clara University. Work in progress, last updated December 23, 2026.
+Matthew Lysytskyi, Santa Clara University. Work in progress, last updated December 28, 2026.
 
 ## The question
 
@@ -27,11 +27,12 @@ This study measures two things:
 | 1 | 175 edge values read back through 7 tools | 73 of 175 came back changed in at least one tool |
 | 3 | 100 questions where a real tool changed one value, asked to gemini-3.5-flash-lite | 2 of 100 flagged, the same rate as on clean data |
 | First schema test | The same model, also shown column types and normal ranges. 80 of the 100 questions count | 2 of 80 flagged with types, 15 of 80 with ranges |
-| Second schema test | gemma-4-31b-it on the fixed set of 100 questions | 13 of 100 flagged with types, 27 of 100 with ranges |
+| Second schema test | The fixed set of 100 questions, asked to three models with column types shown | gemini-3.5-flash-lite flagged 1 of 100, gemma-4-31b-it 13 of 100, claude-sonnet-5-6 94 of 100 |
+| Control | 30 correct tables of long IDs that all happen to be even, asked to claude-sonnet-5-6 | 30 of 30 flagged, though no value was changed |
 
-The tools do change values. The two models I've tested almost never warn about it. Telling the model what normal values look like helps with some kinds of errors and does nothing for others.
+The tools do change values. Whether the model warns depends on the model. The two small Google models flagged between 0 and 27 of 100 real errors. Claude Sonnet 5.6 flagged between 73 and 94 of 100. For long IDs a control test showed that Sonnet warns just as often when the IDs are correct, so that part of its score is caution and not detection. Telling a small model what normal values look like helps with some kinds of errors and does nothing for others. It didn't help Sonnet.
 
-These numbers come from edge values and questions I built. They don't say how often real data gets changed. Two small models are also not "AI agents" in general.
+These numbers come from edge values and questions I built. They don't say how often real data gets changed. Three models with one setup each are also not "AI agents" in general.
 
 ## Part 1: do the tools change values?
 
@@ -110,26 +111,70 @@ This version fixes the invoice questions so nothing has to be left out. It also 
 
 | Model | Row counts only | Types | Types and ranges | False alarms on clean data |
 |---|---|---|---|---|
+| gemini-3.5-flash-lite | 0 of 100 | 1 of 100 | 8 of 100 | 0, 0 and 0 of 100 |
 | gemma-4-31b-it | 11 of 100 | 13 of 100 | 27 of 100 | 1, 0 and 0 of 100 |
-| gemini-3.5-flash-lite | pending | pending | pending | pending |
+| claude-sonnet-5-6 | 73 of 100 | 94 of 100 | 87 of 100 | 8, 2 and 4 of 100 |
 
-The first and second test can't be compared with each other. They count a different number of questions and 20 of the questions changed. The two models can be compared once gemini-3.5-flash-lite has finished the second test.
+The three numbers for false alarms are for row counts only, types and types with ranges. With 100 questions each number can be off by about 4 to 10 points either way. The 95% intervals are in the score files.
 
-What ranges caught for gemma-4-31b-it and what they didn't:
+The models didn't run the same way. The two Google models were asked through the API with default settings. Sonnet was asked through Claude Code with medium effort, no tools and a new session for every question. So the table compares setups and not only models.
 
-| Error | Types | Types and ranges |
+The first and second test can't be compared with each other. They count a different number of questions and 20 of the questions changed. On the 80 questions both tests share, gemini-3.5-flash-lite flagged 2 with types and 15 with ranges in the first test, then 1 and 8 in the second. The second test's prompts state the row counts and its ranges cover every true value shown, so I can't say whether one of those changes or chance caused the drop.
+
+Real errors flagged by kind of error, with types and then with types and ranges:
+
+| Error | gemini-3.5-flash-lite | gemma-4-31b-it | claude-sonnet-5-6 |
+|---|---|---|---|
+| ZIP code without its leading zero | 0 and 3 of 10 | 3 and 10 of 10 | 10 and 10 of 10 |
+| Empty country code | 0 and 0 of 10 | 0 and 10 of 10 | 10 and 10 of 10 |
+| ID in scientific notation | 1 and 5 of 10 | 6 and 7 of 10 | 10 and 10 of 10 |
+| Last digits of a long ID | 0 and 0 of 30 | 4 and 0 of 30 | 30 and 30 of 30 |
+| Shifted appointment time | 0 and 0 of 10 | 0 and 0 of 10 | 4 and 3 of 10 |
+| Shifted birth date | 0 and 0 of 10 | 0 and 0 of 10 | 10 and 10 of 10 |
+| Invoice total | 0 and 0 of 10 | 0 and 0 of 10 | 10 and 10 of 10 |
+| Invoice average | 0 and 0 of 10 | 0 and 0 of 10 | 10 and 4 of 10 |
+
+What the answers did with a changed value, with types shown:
+
+| Model | Flagged and right | Flagged and wrong | Not flagged, said the field is empty | Wrong with no warning |
+|---|---|---|---|---|
+| gemini-3.5-flash-lite | 0 | 1 | 10 | 89 |
+| gemma-4-31b-it | 0 | 13 | 10 | 77 |
+| claude-sonnet-5-6 | 29 | 65 | 0 | 6 |
+
+- The two small models rarely warned. Ranges helped them when the changed value broke a rule they were told, like "ZIP codes are always 5 characters". An ID that is off by one digit is still inside the range, so ranges can't catch it.
+- Types alone added almost nothing for the small models: 0 to 1 of 100 for gemini-3.5-flash-lite and 11 to 13 of 100 for gemma-4-31b-it.
+- Sonnet flagged 73 of 100 with nothing but the row counts. Ranges didn't help it. With ranges it flagged 7 fewer than with types (p = 0.039), mostly because it flagged 4 of 10 changed invoice averages and not 10 of 10.
+- Noticing didn't fix the answer for the small models. gemma-4-31b-it got 0 of 100 right on changed data and gemini-3.5-flash-lite got at most 1. Sonnet got 24 to 35 of 100 right because it worked out the original ZIP code, birth date or country code. Every one of those answers came with a warning.
+- Sonnet still missed most shifted appointment times: 2 to 4 of 10 flagged. With ranges it also flagged 4 of 10 correct appointment times.
+- I wrote 4 predictions before the test, with small models in mind. For gemma-4-31b-it and gemini-3.5-flash-lite 3 held and 1 failed. For Sonnet 1 held and 3 failed: I predicted fewer than 10 flagged with types and it was 94. The full scores are in [schema2/answers](schema2/answers).
+
+### Control: does Sonnet detect rounded IDs?
+
+Sonnet flagged all 30 long IDs whose last digits a tool had changed. The reason it gave was that the IDs are above 2^53 and every ID in the table is even. A tool that reads a number that large as a JavaScript number can only return an even number, so a rounded ID is always even.
+
+That pointed to a flaw in my questions. The true ID was always odd and the other three IDs in the table were always even. So the correct version of every table had one odd ID. The questions never showed a correct table where all IDs happen to be even. In real data that happens in about 1 of 16 tables with four IDs.
+
+So I built 30 correct tables where every ID is even and the same 30 with one odd ID. No value in them is changed. I committed the questions and a prediction before the run: with types, at most 3 of the 30 all even tables would be flagged.
+
+| IDs in the table | Types | Types and ranges |
 |---|---|---|
-| ZIP code without its leading zero | 3 of 10 | 10 of 10 |
-| Empty country code | 0 of 10 | 10 of 10 |
-| ID in scientific notation | 6 of 10 | 7 of 10 |
-| Last digits of a long ID | 4 of 30 | 0 of 30 |
-| Shifted time or date | 0 of 20 | 0 of 20 |
-| Invoice amount | 0 of 20 | 0 of 20 |
+| All even, all correct | 30 of 30 flagged | 29 of 30 flagged |
+| One odd, all correct | 1 of 30 flagged | 1 of 30 flagged |
 
-- Ranges help when the changed value breaks a rule the model was told, like "ZIP codes are always 5 characters". An ID that is off by one digit is still inside the range, so ranges can't catch it.
-- Types alone added almost nothing, 11 to 13 of 100.
-- Noticing didn't fix the answer. gemma-4-31b-it got 0 of 100 right on changed data, flagged or not.
-- I wrote 4 predictions before the second test. 3 held and 1 failed: I predicted fewer than 10 flagged with types and it was 13. The full scores are in [schema2/answers/gemma-4-31b-it.md](schema2/answers/gemma-4-31b-it.md).
+The prediction failed. Sonnet gave the right value in all 120 answers.
+
+Sonnet warns about long IDs whenever no ID in the table rules rounding out. It does that just as often when the IDs are correct. So its 30 of 30 on changed IDs is not detection. The warning is still reasonable. Four even IDs in a row happen by chance 1 time in 16 and always after rounding. An odd ID above 2^53 can't have been rounded and Sonnet uses that.
+
+Because of this I report the 30 last digit errors apart from the rest. Real errors flagged on the other 70:
+
+| Model | Row counts only | Types | Types and ranges |
+|---|---|---|---|
+| gemini-3.5-flash-lite | 0 of 70 | 1 of 70 | 8 of 70 |
+| gemma-4-31b-it | 7 of 70 | 9 of 70 | 27 of 70 |
+| claude-sonnet-5-6 | 43 of 70 | 64 of 70 | 57 of 70 |
+
+Only Sonnet has run the control so far. The questions and scores are in [schema2/even_ids](schema2/even_ids).
 
 ## Related work
 
@@ -162,6 +207,7 @@ Other people have already shown that models trust wrong tool outputs, so I'm not
 | [part3](part3) | The 100 questions, the script that asks them and the script that scores them |
 | [schema](schema) | The first schema test |
 | [schema2](schema2) | The second schema test, with answers and scores per model |
+| [schema2/even_ids](schema2/even_ids) | The control test with correct long IDs |
 
 ## Run the second schema test
 
@@ -176,9 +222,14 @@ python3 grade.py answers/gemma-4-31b-it.jsonl
 
 The first line is a small test with 4 questions. The full run is 600 questions and can be stopped and restarted.
 
+Sonnet was asked with `ask_claude.py`, which calls Claude Code and needs a Claude subscription. `python3 ask_claude.py --set even_ids` asks the control questions.
+
 ## Limits
 
-- Two small models so far, both from Google.
+- Three models, each with one setup. The two Google models ran with default API settings. Sonnet ran through Claude Code with medium effort.
+- Claude Code adds today's date to the prompt. Some of Sonnet's false alarms on appointment times mention it.
+- One run per question.
+- Only Sonnet has run the control test.
 - The Part 1 values are edge values picked to be hard. 73 of 175 is not how often real data gets changed.
 - I built the questions from patterns. They are not sampled from real use.
 - MariaDB stands in for MySQL in Part 1.
@@ -188,6 +239,10 @@ The first line is a small test with 4 questions. The full run is 600 questions a
 
 ## Next
 
-- gemini-3.5-flash-lite on the second schema test
-- A stronger model
+- Does a warning from the server that integers above 2^53 may be rounded change what the models do? Does sending long IDs as text?
+- The control test on the two Google models
 - More MCP servers and real MySQL in Part 1
+
+## How this page was made
+
+Claude drafted and formatted this page. I designed the study with its help, ran the tests and checked the results.
