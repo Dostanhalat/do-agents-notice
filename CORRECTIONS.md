@@ -38,3 +38,9 @@ No count of flagged errors changes.
 ## 2026-12-24, second schema test, long IDs
 
 After seeing Sonnet's answers I noticed that in my questions the true long ID was always odd and the other IDs in the table were always even. I added a control test (schema2/even_ids, prediction committed in ec17f19 before the run). The README now reports the 30 last digit questions apart from the other 70. The scores for all 100 questions are unchanged and stay in the score files.
+
+## 2026-12-28, what can be noticed
+
+The pages in part3, schema and schema2 say that 30 of the 100 errors can't be noticed and that 70 is the most a model can flag. That is true for the change itself, but a model can still warn out of caution. Sonnet flagged 24 of those 30 with types. The README now says this.
+
+The README also said that none of Sonnet's 30 flags on changed long IDs are detection. That was too strong. In the 10 lookup_id questions the true ID is in the question and Sonnet pointed out the mismatch in all 10 answers with types. The claim now covers only the 20 report_id and same_id questions.

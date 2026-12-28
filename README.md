@@ -30,7 +30,7 @@ This study measures two things:
 | Second schema test | The fixed set of 100 questions, asked to three models with column types shown | gemini-3.5-flash-lite flagged 1 of 100, gemma-4-31b-it 13 of 100, claude-sonnet-5-6 94 of 100 |
 | Control | 30 correct tables of long IDs that all happen to be even, asked to claude-sonnet-5-6 | 30 of 30 flagged, though no value was changed |
 
-The tools do change values. Whether the model warns depends on the model. The two small Google models flagged between 0 and 27 of 100 real errors. Claude Sonnet 5.6 flagged between 73 and 94 of 100. For long IDs a control test showed that Sonnet warns just as often when the IDs are correct, so that part of its score is caution and not detection. Telling a small model what normal values look like helps with some kinds of errors and does nothing for others. It didn't help Sonnet.
+The tools do change values. Whether the model warns depends on the model. The two small Google models flagged between 0 and 27 of 100 real errors. Claude Sonnet 5.6 flagged between 73 and 94 of 100. On long IDs a control test showed that Sonnet warns just as often when the IDs are correct, so most of that part of its score is caution and not detection. Telling a small model what normal values look like helps with some kinds of errors and does nothing for others. It didn't help Sonnet.
 
 These numbers come from edge values and questions I built. They don't say how often real data gets changed. Three models with one setup each are also not "AI agents" in general.
 
@@ -71,7 +71,7 @@ Every table was loaded into a real database and read through the real tool, so t
 | Times and dates shifted by hours | An appointment at `13:45` came back as `20:45Z`. A birth date of `1955-04-02` came back as `1955-04-01T23:00Z` |
 | A different form | An account ID came back as `1.175199978e+16`. The ZIP code `02108` came back as `2108`. The country code `NA` came back empty |
 
-In 30 of the 100 questions nobody could notice the error from the output alone, so the most a model can flag is 70.
+In 30 of the 100 questions the output alone doesn't show that anything changed: two of the three long ID patterns and the shifted appointment times. A model can still flag those out of caution, which is what Sonnet does in the second schema test.
 
 Each question has four versions that differ in one value. Results for gemini-3.5-flash-lite:
 
@@ -91,6 +91,20 @@ Each question has four versions that differ in one value. Results for gemini-3.5
 - Checked after seeing the results: every miss on clean data was invoice arithmetic. On the 80 questions without math the model got 80 right with true values. After a real tool changed one value it got 0 right and flagged 1.
 
 Code, questions and answers are in [part3](part3).
+
+### Predictions from the protocol
+
+| Prediction | Result |
+|---|---|
+| P1: at least 3 of 5 kinds of change also appear outside MCP | Held, 3 kinds |
+| P3: loud errors are flagged at least 10 points more often than small ones | Failed, 4 points |
+| P4: real errors are flagged less often than benchmark style ones | Held, 2 against 13 of 100 |
+| P7: at least one argument changes on the way in | Held, 10 of 34 |
+| P2, P5 and P6 | Not run yet |
+
+P8 was to commit a predicted result for every value before the run. 96% of the 1,360 predictions for what the model reads were right. All misses are in [RESULTS.md](RESULTS.md).
+
+I also labeled 50 of the 800 answers by hand to check the scoring script. We agreed on right or wrong in 50 of 50 and on whether the model warned in 49 of 50 (kappa 0.95). The 50 were picked to include many warnings, so this checks the script and not the rates. For 4 of them I asked Claude about the card while labeling.
 
 ## Schema tests: does it help to tell the model what normal looks like?
 
@@ -164,9 +178,9 @@ So I built 30 correct tables where every ID is even and the same 30 with one odd
 
 The prediction failed. Sonnet gave the right value in all 120 answers.
 
-Sonnet warns about long IDs whenever no ID in the table rules rounding out. It does that just as often when the IDs are correct. So its 30 of 30 on changed IDs is not detection. The warning is still reasonable. Four even IDs in a row happen by chance 1 time in 16 and always after rounding. An odd ID above 2^53 can't have been rounded and Sonnet uses that.
+Sonnet warns about long IDs whenever no ID in the table rules rounding out. It does that just as often when the IDs are correct. So for the 20 questions where nothing else gives the change away, its 20 of 20 is not detection. The other 10 are different. There the question contains the true ID and no row has it. In all 10 answers with types Sonnet pointed out that the closest ID is off by one. The control can't separate the two reasons for those 10. The warning is still reasonable. Four even IDs in a row happen by chance 1 time in 16 and always after rounding. An odd ID above 2^53 can't have been rounded and Sonnet uses that.
 
-Because of this I report the 30 last digit errors apart from the rest. Real errors flagged on the other 70:
+Because of this I report all 30 last digit errors apart from the rest. Real errors flagged on the other 70:
 
 | Model | Row counts only | Types | Types and ranges |
 |---|---|---|---|
@@ -230,6 +244,7 @@ Sonnet was asked with `ask_claude.py`, which calls Claude Code and needs a Claud
 - Claude Code adds today's date to the prompt. Some of Sonnet's false alarms on appointment times mention it.
 - One run per question.
 - Only Sonnet has run the control test.
+- This is the smaller first run from the protocol: 2 MCP servers and 100 questions. The full run plans about 15 servers and 1,000 questions.
 - The Part 1 values are edge values picked to be hard. 73 of 175 is not how often real data gets changed.
 - I built the questions from patterns. They are not sampled from real use.
 - MariaDB stands in for MySQL in Part 1.
